@@ -67,5 +67,29 @@
         }
       ]
     }
+  ],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "ecran-telephone.jpg",
+      "sizes": "780x1688",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Catalogue AMINE : volailles, fromages, épicerie, huiles, boissons et emballages"
+    },
+    {
+      "src": "ecran-ordinateur.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Catalogue AMINE sur ordinateur"
+    }
   ]
 }
