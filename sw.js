@@ -9,8 +9,8 @@
  *   quand l'administration l'a activée ; texte mis en forme ici dans la langue de la personne
  *   (self.aminePushText, ajouté à la publication).
  */
-const CACHE = 'amine-3.0.0-dd2c30bc2318'
-const SHELL = ['./', './manifest.webmanifest', './icon-192.2943a59a.png', './icon-512.6e30d097.png', './badge-96.1dbd4875.png']
+const CACHE = 'amine-3.0.0-32cf3dc428ed'
+const SHELL = ['./', './manifest.webmanifest', './icon-192.01204f79.png', './icon-512.896ce45b.png', './badge-96.f05fd44d.png']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -84,8 +84,8 @@ self.addEventListener('push', (event) => {
     self.registration.showNotification(text.title, {
       body: text.body,
       tag: text.tag,
-      icon: './icon-192.2943a59a.png',
-      badge: './badge-96.1dbd4875.png',
+      icon: './icon-192.01204f79.png',
+      badge: './badge-96.f05fd44d.png',
       data: { link: text.link },
     }),
   )

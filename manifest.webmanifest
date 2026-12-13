@@ -18,19 +18,19 @@
   ],
   "icons": [
     {
-      "src": "icon-192.2943a59a.png",
+      "src": "icon-192.01204f79.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.6e30d097.png",
+      "src": "icon-512.896ce45b.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-maskable-512.c3800def.png",
+      "src": "icon-maskable-512.825fd9ec.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -42,7 +42,7 @@
       "url": "./#/catalog",
       "icons": [
         {
-          "src": "icon-192.2943a59a.png",
+          "src": "icon-192.01204f79.png",
           "sizes": "192x192"
         }
       ]
@@ -52,7 +52,7 @@
       "url": "./#/orders",
       "icons": [
         {
-          "src": "icon-192.2943a59a.png",
+          "src": "icon-192.01204f79.png",
           "sizes": "192x192"
         }
       ]
@@ -62,7 +62,7 @@
       "url": "./#/assistant",
       "icons": [
         {
-          "src": "icon-192.2943a59a.png",
+          "src": "icon-192.01204f79.png",
           "sizes": "192x192"
         }
       ]
