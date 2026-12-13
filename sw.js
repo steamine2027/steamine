@@ -9,7 +9,7 @@
  *   quand l'administration l'a activée ; texte mis en forme ici dans la langue de la personne
  *   (self.aminePushText, ajouté à la publication).
  */
-const CACHE = 'amine-3.0.0-a26ee3f4366e'
+const CACHE = 'amine-3.0.0-f25be2bb64e1'
 const SHELL = ['./', './manifest.webmanifest', './icon-192.01204f79.png', './icon-512.896ce45b.png', './badge-96.f05fd44d.png']
 
 self.addEventListener('install', (event) => {
