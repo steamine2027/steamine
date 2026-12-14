@@ -11,7 +11,7 @@ données © contributeurs OpenStreetMap (ODbL).
 Lecture des photos : Tesseract.js 7.0.0 (Apache-2.0), données de langue tessdata (Apache-2.0).
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-zad4c+lWiqhi5AFWztOPfqEM1F1LRlh+5mkd2aLsfVk=' 'sha256-gClgOXqJmOBDxFFLs549zTsspoO0v/CTHi0vBnCAKo8=' 'sha256-dFKpXL5AuUAUf3xfkoTZ4GiAJXfoQeKQFKKWMSMIpgg=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://api.met.no https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-zad4c+lWiqhi5AFWztOPfqEM1F1LRlh+5mkd2aLsfVk=' 'sha256-PKf2KJXfRhToRPDnoUts5ufqdyfueJrxqO1PVdsGUBw=' 'sha256-VoiO7K6dn3y/pbBLlbVSYguqgdH1az6fibpJP6aiaNo=' 'sha256-KtjC2Xp7h5//x+J5rzv07SzHVtF6CMNfVRO6faXwjWg=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://api.met.no https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0a203d">
 <meta name="description" content="AMINE · أمين — produits frais, épicerie et boissons livrés aux restaurants, cafés et hôtels de Tunis depuis les dépôts AMINE. Tout près de vous.">
@@ -189,6 +189,42 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
 .dhaki__toggle{border-color:#8cc0f2;color:#cfe4fa}.dhaki__items li{background:#10243a;border-color:#21405f}.dhaki__step button{background:#17324e;border-color:#21405f;color:#cfe4fa}}
 .dhaki__items[hidden]{display:none}
 .dhaki__ractions .dhaki__addall,.dhaki__ractions .dhaki__toggle{min-height:38px;padding:8px 14px;font-size:.86rem}
+.dhaki__week>div small+b+small{color:#5b6b7d;font-size:.74rem}
+.dhaki__days{display:flex;align-items:flex-end;gap:3px;height:46px;margin:8px 0 2px;padding:0 2px}
+.dhaki__days span{flex:1;border-radius:3px 3px 0 0;background:#bcd5ef;min-height:3px}
+.dhaki__days span.is-today{background:#2a6fb5}
+.dhaki__daily{margin:4px 0 6px}
+.dhaki__daily summary{cursor:pointer;font-weight:700;font-size:.86rem;color:#1d5b99;min-height:36px;display:flex;align-items:center}
+.dhaki__daily table{width:100%;border-collapse:collapse;font-size:.84rem}
+.dhaki__daily th{text-align:start;font-size:.72rem;color:#5b6b7d;padding:5px 6px;border-bottom:1px solid #dbe7f4}
+.dhaki__daily td{padding:6px;border-bottom:1px solid #eef3f9}
+.dhaki__daily tr.is-today td{font-weight:700}
+.dhaki__reco.tone-fidelys{background:linear-gradient(160deg,#eef5ff,#fff);border-color:#9cc3ea}
+.tone-fidelys .dhaki__rico{background:#d9e8fb}
+.dhaki__later{font:inherit;font-size:.84rem;font-weight:700;min-height:38px;padding:8px 12px;border:0;background:transparent;color:#4a5d73;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.dhaki__renewopts{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.dhaki__renewopts[hidden]{display:none}
+.dhaki__renewopts fieldset{border:0;margin:0;padding:0}
+.dhaki__renewopts legend{font-size:.76rem;color:#4a5d73;padding:0;margin-bottom:4px}
+.dhaki__wd{display:flex;flex-wrap:wrap;gap:4px}
+.dhaki__wd button{font:inherit;font-size:.8rem;font-weight:700;min-width:40px;min-height:36px;padding:4px 8px;border-radius:10px;border:1.5px solid #c9d8e8;background:#fff;color:#1d5b99;cursor:pointer}
+.dhaki__wd button[aria-pressed=true]{background:#2a6fb5;border-color:#2a6fb5;color:#fff}
+.dhaki__slot{display:flex;flex-direction:column;gap:3px;font-size:.76rem;color:#4a5d73}
+.dhaki__slot select{font:inherit;font-size:.86rem;min-height:36px;border-radius:10px;border:1px solid #c9d8e8;padding:0 8px;background:#fff;color:#0a203d}
+.dhaki__added a{color:#1d5b99;font-weight:700}
+.dhaki-join{display:flex;align-items:center;gap:12px;margin:12px 0;padding:12px 14px;border-radius:16px;background:#fff;border:1px solid #cfe0f3;color:#0a203d;text-decoration:none;box-shadow:0 6px 16px -14px rgba(10,32,61,.5)}
+.dhaki-join>span:first-child{font-size:1.6rem;flex:none}
+.dhaki-join>span:nth-child(2){flex:1;display:flex;flex-direction:column;gap:2px}
+.dhaki-join small{color:#4a5d73;font-size:.8rem}
+.dhaki-join>span:last-child{font-weight:700;color:#1d5b99}
+@media (prefers-color-scheme:dark){
+.dhaki__days span{background:#2b4a6b}.dhaki__days span.is-today{background:#8cc0f2}
+.dhaki__daily summary,.dhaki__added a{color:#8cc0f2}.dhaki__daily th{color:#a9b8c8}.dhaki__daily th,.dhaki__daily td{border-color:#21405f}
+.dhaki__reco.tone-fidelys{background:linear-gradient(160deg,#12304d,#132a42);border-color:#2d5a86}.tone-fidelys .dhaki__rico{background:#1d3f62}
+.dhaki__later{color:#a9b8c8}.dhaki__renewopts legend,.dhaki__slot{color:#a9b8c8}
+.dhaki__wd button,.dhaki__slot select{background:#10243a;border-color:#2b4a6b;color:#cfe4fa}.dhaki__wd button[aria-pressed=true]{background:#2a6fb5;border-color:#2a6fb5;color:#fff}
+.dhaki-join{background:#132a42;border-color:#21405f;color:#e8f0f8}.dhaki-join small{color:#a9b8c8}.dhaki-join>span:last-child{color:#8cc0f2}
+.dhaki__week>div small+b+small{color:#a9b8c8}}
 .dhakia{margin:0 0 18px;padding:18px;border-radius:20px;background:linear-gradient(160deg,#eaf3fc,#fff);border:1px solid #cfe0f3;color:#0a203d}
 .dhakia h2{margin:0 0 6px;font-size:1.3rem}
 .dhakia h3{margin:0;font-size:1.02rem}
@@ -224,6 +260,115 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
 .dhakia__list li,.dhakia__new,.dhakia__table,.dhakia__form input,.dhakia__form select,.dhakia__form textarea{background:#132a42;border-color:#21405f;color:#e8f0f8}
 .dhakia__table th{background:#17324e;color:#a9b8c8}.dhakia__table th,.dhakia__table td{border-color:#21405f}.dhakia__muted,.dhakia__list li small{color:#a9b8c8}.dhakia__new summary{color:#8cc0f2}
 .dhakia__place{background:#17324e;border-color:#21405f}.dhakia__chips span{background:#1d3f62;color:#cfe4fa}}
+.ctl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ctl-go{position:relative;margin:0 0 14px;z-index:5}
+.ctl-go__row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ctl-go__field{flex:1 1 280px;display:flex;align-items:center;gap:8px;padding:0 12px;min-height:44px;border-radius:14px;background:#fff;border:1.5px solid #c9ddf3;box-shadow:0 6px 16px -14px rgba(10,32,61,.5)}
+.ctl-go__field:focus-within{border-color:#2a6fb5;box-shadow:0 0 0 3px rgba(42,111,181,.18)}
+.ctl-go__field input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:.95rem;color:#0a203d;min-height:40px}
+.ctl-go__quick{display:flex;flex-wrap:wrap;gap:6px}
+.ctl-go__quick a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;background:#e6f0fb;color:#1d5b99;font-weight:700;font-size:.84rem;text-decoration:none}
+.ctl-go__quick a:first-child{background:#2a6fb5;color:#fff}
+.ctl-go__quick a:hover{filter:brightness(.96)}
+.ctl-go__res{position:absolute;inset-inline:0;top:calc(100% + 6px);max-height:60vh;overflow:auto;padding:6px;border-radius:14px;background:#fff;border:1px solid #c9ddf3;box-shadow:0 18px 40px -18px rgba(10,32,61,.45)}
+.ctl-go__res a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;color:#0a203d;text-decoration:none}
+.ctl-go__res a:hover,.ctl-go__res a:focus{background:#eaf3fc;outline:0}
+.ctl-go__res a>span:last-child{display:flex;flex-direction:column;min-width:0}
+.ctl-go__res small{color:#5b6b7d;font-size:.78rem}
+.ctl-go__h{margin:6px 10px 2px;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#5b6b7d}
+.ctl-go__none{margin:8px 10px;color:#5b6b7d}
+.ctl{margin:0 0 18px;padding:18px;border-radius:20px;background:#fff;border:1px solid #cfe0f3;color:#0a203d}
+.ctl h2{margin:0 0 6px;font-size:1.3rem}
+.ctl h3{margin:0 0 8px;font-size:1.02rem}
+.ctl h4{margin:0 0 4px;font-size:1rem}
+.ctl section{margin-top:14px}
+.ctl-muted{color:#5b6b7d;font-size:.82rem}
+.ctl-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.ctl-kpi{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:14px;background:#f3f8fe;border:1px solid #dbe7f4}
+.ctl-kpi small{color:#4a5d73;font-size:.78rem}.ctl-kpi b{font-size:1.25rem}
+.is-up{color:#15803d}.is-down{color:#b42318}
+.ctl-live{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0}
+.ctl-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#e6f0fb;color:#1d5b99;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.ctl-pill.is-delivered{background:#e3f3e8;color:#14532d}.ctl-pill.is-cancelled,.ctl-pill.is-rejected{background:#fde8e6;color:#8a1c12}
+.ctl-daily{margin-top:10px}
+.ctl-daily summary{cursor:pointer;font-weight:700;color:#1d5b99;min-height:36px;display:flex;align-items:center}
+.ctl table{width:100%;border-collapse:collapse;font-size:.86rem}
+.ctl th{text-align:start;font-size:.74rem;color:#5b6b7d;font-weight:700;padding:6px 8px;border-bottom:1px solid #dbe7f4}
+.ctl td{padding:7px 8px;border-bottom:1px solid #eef3f9}
+.ctl tr.is-today td{font-weight:700;background:#f3f8fe}
+.ctl-bar{display:block;height:8px;border-radius:4px;background:#2a6fb5;min-width:2px}
+.ctl-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid #dbe7f4;margin-bottom:12px}
+.ctl-tabs button{font:inherit;font-weight:700;font-size:.9rem;padding:10px 14px;min-height:44px;border:0;background:transparent;color:#4a5d73;border-bottom:3px solid transparent;cursor:pointer}
+.ctl-tabs button[aria-selected=true]{color:#1d5b99;border-bottom-color:#2a6fb5}
+.ctl-bar-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl-bar-row input{flex:1 1 200px;min-height:40px;padding:0 12px;border-radius:12px;border:1px solid #c9d8e8;font:inherit;background:#fff;color:inherit}
+.ctl-seg{display:inline-flex;border-radius:999px;background:#eef4fb;padding:3px}
+.ctl-seg button{font:inherit;font-size:.85rem;font-weight:700;padding:6px 14px;min-height:36px;border:0;border-radius:999px;background:transparent;color:#4a5d73;cursor:pointer}
+.ctl-seg button[aria-pressed=true]{background:#fff;color:#1d5b99;box-shadow:0 2px 6px -3px rgba(10,32,61,.4)}
+.ctl-prices{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ctl-prices li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);gap:12px;align-items:start;padding:12px;border-radius:14px;background:#fff;border:1px solid #dbe7f4}
+.ctl-prices li.is-flag{border-color:#f2b8b0;background:#fffafa}
+.ctl-prices__name{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ctl-prices__name small{color:#5b6b7d;font-size:.78rem}
+.ctl-flag{align-self:flex-start;font-size:.76rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#fde8e6;color:#8a1c12}
+.ctl-flag.is-low{background:#fff1d6;color:#7a4a00}.ctl-flag.is-info{background:#eef4fb;color:#1d5b99}
+.ctl-prices__nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0}
+.ctl-prices__nums div{display:flex;flex-direction:column}
+.ctl-prices__nums dt{font-size:.72rem;color:#5b6b7d}.ctl-prices__nums dd{margin:0;font-weight:700;font-size:.88rem}
+.ctl-prices__edit{display:grid;grid-template-columns:1fr 1fr;gap:6px;align-items:end}
+.ctl label{display:flex;flex-direction:column;gap:3px;font-size:.78rem;color:#4a5d73}
+.ctl input:not([type=checkbox]),.ctl select{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #c9d8e8;font:inherit;font-size:.92rem;background:#fff;color:#0a203d}
+.ctl input:focus,.ctl select:focus{outline:2px solid #2a6fb5;outline-offset:1px}
+.ctl-prices__btns{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;align-items:center}
+.ctl-btn{font:inherit;font-weight:700;font-size:.86rem;min-height:40px;padding:8px 16px;border-radius:999px;border:0;background:#2a6fb5;color:#fff;cursor:pointer}
+.ctl-btn[disabled]{opacity:.55;cursor:default}
+.ctl-btn.is-ghost{background:transparent;border:1.5px solid #b42318;color:#b42318}
+.ctl-btn.is-main{min-height:46px;font-size:.95rem;padding:10px 22px}
+.ctl-link{font:inherit;font-weight:700;font-size:.84rem;background:transparent;border:0;color:#1d5b99;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px;padding:4px 6px}
+.ctl-okmsg{grid-column:1/-1;color:#15803d;font-weight:700}.ctl-errmsg{grid-column:1/-1;color:#b42318;font-weight:700}
+.ctl-ok{margin:6px 0;padding:8px 12px;border-radius:10px;background:#e3f3e8;color:#14532d}
+.ctl-err{margin:6px 0;padding:8px 12px;border-radius:10px;background:#fde8e6;color:#8a1c12}
+.ctl-flash{display:grid;gap:10px;padding:14px;border-radius:16px;background:#f3f8fe;border:1px solid #dbe7f4;max-width:720px}
+.ctl-flash fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.ctl-flash legend{font-size:.78rem;color:#4a5d73;margin-bottom:4px;padding:0}
+.ctl-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ctl-chips button{font:inherit;font-size:.86rem;font-weight:700;min-height:38px;padding:6px 14px;border-radius:999px;border:1.5px solid #c9d8e8;background:#fff;color:#1d5b99;cursor:pointer}
+.ctl-chips button[aria-pressed=true]{background:#2a6fb5;border-color:#2a6fb5;color:#fff}
+.ctl-inline{flex-direction:row!important;flex-wrap:wrap;align-items:center;gap:8px!important}
+.ctl-inline input{max-width:200px}
+.ctl-row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ctl-check{flex-direction:row!important;align-items:center;gap:8px!important;font-size:.86rem!important;color:#0a203d!important;min-height:36px}
+.ctl-check input{width:20px;height:20px}
+.ctl-flist{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-width:720px}
+.ctl-flist li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:#fff;border:1px solid #dbe7f4}
+.ctl-flist li>div{flex:1;min-width:200px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.ctl-flist li small{flex-basis:100%;color:#5b6b7d;font-size:.78rem}
+.ctl-flist li.is-ended,.ctl-flist li.is-stopped,.ctl-flist li.is-soldout{opacity:.65}
+.ctl-state{font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#e6f0fb;color:#1d5b99}
+.ctl-flist li.is-live .ctl-state{background:#2a6fb5;color:#fff}
+.ctl-pct{color:#b42318}
+.ctl-orders a{color:#1d5b99;font-weight:700}
+@media (max-width:860px){.ctl-prices li{grid-template-columns:1fr}.ctl-row2{grid-template-columns:1fr}}
+@media (prefers-color-scheme:dark){
+.ctl,.ctl-go__res,.ctl-go__field{background:#10243a;border-color:#21405f;color:#e8f0f8}
+.ctl-go__field input,.ctl-go__res a{color:#e8f0f8}.ctl-go__res a:hover,.ctl-go__res a:focus{background:#17324e}
+.ctl-go__quick a{background:#17324e;color:#cfe4fa}.ctl-go__quick a:first-child{background:#2a6fb5;color:#fff}
+.ctl-muted,.ctl-go__res small,.ctl-go__h,.ctl-kpi small,.ctl th,.ctl-prices__name small,.ctl-prices__nums dt,.ctl label,.ctl-flash legend,.ctl-flist li small{color:#a9b8c8}
+.ctl-kpi,.ctl-flash,.ctl tr.is-today td{background:#132a42;border-color:#21405f}
+.ctl-prices li,.ctl-flist li{background:#0e1f33;border-color:#21405f}.ctl-prices li.is-flag{background:#2a1416;border-color:#7a2a22}
+.ctl input:not([type=checkbox]),.ctl select,.ctl-bar-row input,.ctl-chips button{background:#0e1f33;border-color:#2b4a6b;color:#e8f0f8}
+.ctl-chips button[aria-pressed=true]{background:#2a6fb5;border-color:#2a6fb5;color:#fff}
+.ctl-seg{background:#17324e}.ctl-seg button{color:#a9b8c8}.ctl-seg button[aria-pressed=true]{background:#0e1f33;color:#cfe4fa}
+.ctl-tabs{border-color:#21405f}.ctl-tabs button{color:#a9b8c8}.ctl-tabs button[aria-selected=true]{color:#8cc0f2;border-bottom-color:#8cc0f2}
+.ctl th,.ctl td{border-color:#21405f}.ctl-link,.ctl-orders a,.ctl-daily summary{color:#8cc0f2}
+.ctl-pill,.ctl-state{background:#17324e;color:#cfe4fa}.ctl-flag.is-info{background:#17324e;color:#cfe4fa}
+.ctl-flag{background:#4a1d1a;color:#ffd2cc}.ctl-flag.is-low{background:#4a3410;color:#ffe2a8}
+.is-up{color:#4ade80}.is-down,.ctl-pct{color:#ff8a7a}.ctl-btn.is-ghost{border-color:#ff8a7a;color:#ff8a7a}
+}
+.ctl-prices li>*{min-width:0}
+.ctl-prices__edit input{width:100%;box-sizing:border-box}
+.ctl-prices__nums dd small{display:block;font-size:.76rem}
+.ctl-prices__edit label{min-width:0}
 </style><script id="amine-dhaki-js">// « أمين الذكي » : carte de conseils du jour sur l'accueil d'un restaurant connecté.
 // Données réelles seulement : météo à l'adresse de livraison du restaurant (MET Norway, CC BY 4.0)
 // et commandes passées du restaurant (list_my_orders).
@@ -231,7 +376,7 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
   const ROBOT = 'data:image/webp;base64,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';
   const CFG = JSON.parse(document.getElementById('amine-config').textContent);
   const TUNIS = { lat: 36.8008, lng: 10.18, label: null, zone: null }; // si aucune adresse n'est enregistrée
-  const ACTIVE = ['pending', 'accepted', 'preparing', 'ready', 'picked_up', 'assigned', 'out_for_delivery'];
+  const ACTIVE = ['placed', 'pending', 'accepted', 'preparing', 'ready', 'picked_up', 'assigned', 'out_for_delivery'];
   const DONE = ['cancelled', 'rejected'];
 
   const T = {
@@ -255,6 +400,13 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       propose: 'À prévoir', usualQty: 'habituel : {q}', addAll: 'Tout ajouter au panier', added: '✓ Ajouté au panier', addFail: 'Panier occupé par un autre dépôt : videz-le d’abord.', addOne: 'Ajouter',
       restockAdd: 'Ajouter {q}',
       less: 'Moins', more: 'Plus',
+      daily: 'Mes achats jour par jour', todaySpent: 'Aujourd’hui', yesterday: 'Hier', last14: 'Détail des 14 derniers jours', dayCol: 'Jour', amountCol: 'Montant', nOrders: '{n} cmd',
+      renewKicker: 'AMINE FIDELYS', renewTitle: 'Renouvellement automatique', renewWhy: 'Vous commandez surtout {d}. Activez le renouvellement : votre commande habituelle est créée automatiquement la veille de chaque jour choisi, au prix du jour. Vous pouvez ensuite la modifier ou l’annuler comme une commande normale.',
+      renewOn: 'Activer le renouvellement', renewLater: 'Plus tard', renewDays: 'Jours de livraison', renewSlot: 'Créneau', slots: { am: 'Matin', noon: 'Midi', pm: 'Après-midi' }, renewSaving: 'Activation…',
+      renewDone: '✓ Activé. Première commande créée la veille du {d}.', vsYest: 'vs hier', renewManage: 'Gérer mes commandes récurrentes →', renewNoDay: 'Choisissez au moins un jour.',
+      renewErr: { BUSINESS_REQUIRED: 'Ajoutez d’abord le nom de votre restaurant (Mon restaurant › Entreprise).', ADDRESS_REQUIRED: 'Ajoutez d’abord une adresse de livraison.', PRODUCT_UNAVAILABLE: 'Un produit n’est plus disponible : retirez-le de la liste.', TOO_MANY_RECURRING: 'Vous avez déjà 10 commandes récurrentes.', ACCOUNT_NOT_ALLOWED: 'Paiement non autorisé.', other: 'Activation impossible pour le moment. Réessayez.' },
+      wdNames: ['', 'le lundi', 'le mardi', 'le mercredi', 'le jeudi', 'le vendredi', 'le samedi', 'le dimanche'], wdShort: ['', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'], and: ' et ',
+      courierCta: 'Vous avez un scooter ou une voiture ? Devenez livreur AMINE', courierSub: 'Livrez les restaurants de votre zone, quand vous voulez.',
       recos: 'Recommandations du jour', outlook: 'Prévisions du jour', addOrder: 'Ajouter à la commande', viewList: 'Voir la liste', hideList: 'Masquer la liste',
       marginNote: 'Quantités : votre habitude +20 % (marge de prudence, modifiable).',
       act: { match: 'Préparez le match', event: 'Préparez l’événement', ceremony: 'Préparez la cérémonie', power_cut: 'Coupure d’électricité : anticipez', water_cut: 'Coupure d’eau : faites des réserves', prevention: 'Prévention', other: 'À savoir' },
@@ -287,6 +439,13 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       propose: 'حضّر', usualQty: 'عادة: {q}', addAll: 'زيد الكل للسلة', added: '✓ تزاد للسلة', addFail: 'السلة فيها مخزن آخر: فرّغها قبل.', addOne: 'زيد',
       restockAdd: 'زيد {q}',
       less: 'نقّص', more: 'زيد واحد',
+      daily: 'شرائي نهار بنهار', todaySpent: 'اليوم', yesterday: 'البارح', last14: 'تفصيل آخر 14 يوم', dayCol: 'النهار', amountCol: 'المبلغ', nOrders: '{n} طلبية',
+      renewKicker: 'AMINE FIDELYS', renewTitle: 'التجديد الأوتوماتيكي', renewWhy: 'أكثر شي تطلب نهار {d}. فعّل التجديد: طلبيتك العادية تتعمل وحدها نهار قبل كل نهار تختارو، بسوم النهار. تنجم تبدّلها ولا تبطلها كيف أي طلبية.',
+      renewOn: 'فعّل التجديد', renewLater: 'من بعد', renewDays: 'أيام التوصيل', renewSlot: 'الوقت', slots: { am: 'الصباح', noon: 'القايلة', pm: 'العشية' }, renewSaving: 'قاعد يفعّل…',
+      renewDone: '✓ تفعّل. أول طلبية تتعمل نهار قبل {d}.', vsYest: 'مقارنة بالبارح', renewManage: 'تصرّف في الطلبيات المتكررة ←', renewNoDay: 'اختار نهار على الأقل.',
+      renewErr: { BUSINESS_REQUIRED: 'زيد اسم المطعم قبل (مطعمي › الشركة).', ADDRESS_REQUIRED: 'زيد عنوان توصيل قبل.', PRODUCT_UNAVAILABLE: 'فما منتوج موش متوفر: نحّيه من القائمة.', TOO_MANY_RECURRING: 'عندك ديجا 10 طلبيات متكررة.', ACCOUNT_NOT_ALLOWED: 'طريقة الخلاص موش مسموحة.', other: 'التفعيل ما نجحش توا. عاود جرّب.' },
+      wdNames: ['', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'], wdShort: ['', 'اث', 'ثل', 'أر', 'خم', 'جم', 'سب', 'أح'], and: ' و ',
+      courierCta: 'عندك سكوتر ولا كرهبة؟ ولّي ليفرور مع أمين', courierSub: 'وصّل للمطاعم في منطقتك، وقت ما تحب.',
       recos: 'توصيات ذكية اليوم', outlook: 'توقعات اليوم', addOrder: 'إضافة للطلب', viewList: 'عرض القائمة', hideList: 'خبّي القائمة',
       marginNote: 'الكميات: عادتك +20٪ (احتياط، تنجم تبدّلها).',
       act: { match: 'حضّر للماتش', event: 'حضّر للحدث', ceremony: 'حضّر للحفلة', power_cut: 'قطع الضو: حضّر روحك', water_cut: 'قطع الماء: خزّن ماء', prevention: 'وقاية', other: 'معلومة' },
@@ -319,6 +478,13 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       propose: 'To plan', usualQty: 'usual: {q}', addAll: 'Add all to cart', added: '✓ Added to cart', addFail: 'Your cart holds another depot: empty it first.', addOne: 'Add',
       restockAdd: 'Add {q}',
       less: 'Less', more: 'More',
+      daily: 'My purchases day by day', todaySpent: 'Today', yesterday: 'Yesterday', last14: 'Last 14 days in detail', dayCol: 'Day', amountCol: 'Amount', nOrders: '{n} orders',
+      renewKicker: 'AMINE FIDELYS', renewTitle: 'Automatic renewal', renewWhy: 'You mostly order on {d}. Turn on renewal: your usual order is created automatically the day before each chosen day, at the day’s price. You can then edit or cancel it like any order.',
+      renewOn: 'Turn on renewal', renewLater: 'Later', renewDays: 'Delivery days', renewSlot: 'Time slot', slots: { am: 'Morning', noon: 'Noon', pm: 'Afternoon' }, renewSaving: 'Turning on…',
+      renewDone: '✓ On. First order created the day before {d}.', vsYest: 'vs yesterday', renewManage: 'Manage my recurring orders →', renewNoDay: 'Choose at least one day.',
+      renewErr: { BUSINESS_REQUIRED: 'Add your restaurant name first (My restaurant › Business).', ADDRESS_REQUIRED: 'Add a delivery address first.', PRODUCT_UNAVAILABLE: 'A product is no longer available: remove it from the list.', TOO_MANY_RECURRING: 'You already have 10 recurring orders.', ACCOUNT_NOT_ALLOWED: 'Payment method not allowed.', other: 'Could not turn it on right now. Try again.' },
+      wdNames: ['', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], wdShort: ['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], and: ' and ',
+      courierCta: 'Got a scooter or a car? Become an AMINE courier', courierSub: 'Deliver restaurants in your area, whenever you want.',
       recos: 'Today’s recommendations', outlook: 'Today’s outlook', addOrder: 'Add to order', viewList: 'View list', hideList: 'Hide list',
       marginNote: 'Quantities: your usual +20% (safety margin, editable).',
       act: { match: 'Get ready for the match', event: 'Get ready for the event', ceremony: 'Get ready for the ceremony', power_cut: 'Power cut: plan ahead', water_cut: 'Water cut: stock up', prevention: 'Prevention', other: 'Good to know' },
@@ -357,7 +523,7 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
 
   async function getJSON(url, opts = {}, ms = 8000) {
     const c = new AbortController(); const id = setTimeout(() => c.abort(), ms);
-    try { const r = await fetch(url, { ...opts, signal: c.signal }); if (!r.ok) throw new Error(r.status); return await r.json(); }
+    try { const r = await fetch(url, { ...opts, signal: c.signal }); if (!r.ok) { const j = await r.json().catch(() => null); throw new Error((j && j.message) || r.status); } return await r.json(); }
     finally { clearTimeout(id); }
   }
 
@@ -374,7 +540,9 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       let zone = null; try { zone = JSON.parse(localStorage.getItem('amine.zone') || 'null'); } catch {}
       const geo = (list || []).filter((a) => a.lat != null && a.lng != null);
       const a = geo.find((x) => zone && x.zone_id === zone) || geo[0];
-      if (a) return { lat: Number(a.lat), lng: Number(a.lng), label: a.label || a.line || null, zone: a.zone_id || null };
+      if (a) return { lat: Number(a.lat), lng: Number(a.lng), label: a.label || a.line || null, zone: a.zone_id || null, id: a.id || null };
+      const any = (list || []).find((x) => zone && x.zone_id === zone) || (list || [])[0];
+      if (any) return { ...TUNIS, id: any.id || null, zone: any.zone_id || null };
     } catch {}
     return TUNIS;
   }
@@ -457,7 +625,18 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       } else if (d >= prevMonday && d < monday) wk.prev += o.total || 0;
     }
     wk.top = Object.entries(wk.top).sort((a, b) => b[1] - a[1]).slice(0, 3);
-    return { count: recent.length, byDay, usual, restock, active, week: wk };
+    // Jour par jour (14 jours, heure de Tunis).
+    const daily = [];
+    for (let i = 0; i < 14; i++) daily.push({ day: tunisDay(new Date(Date.now() - i * day)), spent: 0, orders: 0 });
+    const idx = Object.fromEntries(daily.map((d, i) => [d.day, i]));
+    for (const o of valid) { const i = idx[tunisDay(new Date(o.placed_at))]; if (i !== undefined) { daily[i].spent += o.total || 0; daily[i].orders += 1; } }
+    // Jours de commande habituels sur 60 jours (1 = lundi … 7 = dimanche) et créneau habituel.
+    const iso = [0, 0, 0, 0, 0, 0, 0, 0], last60 = valid.filter((o) => now - Date.parse(o.placed_at) <= 60 * day);
+    for (const o of last60) { const w = tunisParts(new Date(o.placed_at)).wd; iso[w === 0 ? 7 : w] += 1; }
+    const top = Math.max(...iso);
+    const renewDays = top >= 2 ? [1, 2, 3, 4, 5, 6, 7].filter((d) => iso[d] >= 2 && iso[d] >= top * 0.5).sort((a, b) => iso[b] - iso[a]).slice(0, 3).sort((a, b) => a - b) : [];
+    const slot = usual ? (usual.h < 11 ? 'am' : usual.h < 14 ? 'noon' : 'pm') : 'am';
+    return { count: recent.length, byDay, usual, restock, active, week: wk, daily, renew: { days: renewDays, slot, orders60: last60.length } };
   }
 
   const money = (m) => {
@@ -596,6 +775,47 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
     </div>${top}`;
   }
 
+  function dailyHtml(L, l, a) {
+    const d = a.daily; if (!d || !d.some((x) => x.orders)) return '';
+    const max = Math.max(1, ...d.map((x) => x.spent));
+    const dfmt = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'UTC', weekday: 'short', day: 'numeric' });
+    const delta = d[1].spent > 0 ? Math.round(((d[0].spent - d[1].spent) / d[1].spent) * 100) : null;
+    return `<h3 class="dhaki__h">${esc(L.daily)}</h3><div class="dhaki__week">
+      <div><small>${esc(L.todaySpent)}</small><b class="tabular">${money(d[0].spent)}</b><small>${esc(fill(L.nOrders, { n: d[0].orders }))}</small></div>
+      <div><small>${esc(L.yesterday)}</small><b class="tabular">${money(d[1].spent)}</b><small>${esc(fill(L.nOrders, { n: d[1].orders }))}</small></div>
+      ${delta !== null ? `<div><small>${esc(L.vsYest)}</small><b class="tabular ${delta > 0 ? 'is-up' : delta < 0 ? 'is-down' : ''}">${delta > 0 ? '+' : ''}${delta} %</b></div>` : ''}
+    </div>
+    <div class="dhaki__days" aria-hidden="true">${d.slice().reverse().map((x, i) => `<span class="${i === 13 ? 'is-today' : ''}" style="height:${Math.max(3, Math.round((x.spent / max) * 100))}%" title="${esc(x.day)}"></span>`).join('')}</div>
+    <details class="dhaki__daily"><summary>${esc(L.last14)}</summary><table><thead><tr><th>${esc(L.dayCol)}</th><th>${esc(L.orders)}</th><th>${esc(L.amountCol)}</th></tr></thead><tbody>
+      ${d.map((x, i) => `<tr${i === 0 ? ' class="is-today"' : ''}><td>${esc(i === 0 ? L.todaySpent : dfmt.format(new Date(x.day + 'T12:00:00Z')))}</td><td class="tabular">${x.orders}</td><td class="tabular">${money(x.spent)}</td></tr>`).join('')}
+    </tbody></table></details>`;
+  }
+
+  // AMINE FIDELYS : proposer la commande récurrente construite à partir des achats passés.
+  function renewItems() {
+    return CTX.habits.filter((h) => (h.times || 0) >= 3).map((h) => ({ p: byRef(h.ref), qty: Math.max(1, h.usual_qty || 1) })).filter((x) => x.p).slice(0, 10);
+  }
+  function renewHtml(L, l, a) {
+    const R = CTX.renew; if (!R || !R.show) return '';
+    const list = R.items, days = R.days;
+    const dl = days.map((d) => L.wdNames[d]); const dtext = dl.length > 1 ? `${dl.slice(0, -1).join(', ')}${L.and}${dl[dl.length - 1]}` : dl[0];
+    const sum = list.slice(0, 3).map((x) => `${esc(pname(l, x.p))} <b class="tabular">×${x.qty}</b>`).join(' · ') + (list.length > 3 ? ` · +${list.length - 3}` : '');
+    return `<article class="dhaki__reco tone-fidelys is-wide" data-group="renew" data-renew-card>
+      <div class="dhaki__rtop"><span class="dhaki__rico" aria-hidden="true">🔁</span><div><small class="dhaki__kicker">${esc(L.renewKicker)}</small><b class="dhaki__rtitle">${esc(L.renewTitle)}</b></div></div>
+      <p class="dhaki__rbody">${esc(fill(L.renewWhy, { d: dtext }))}</p>
+      <p class="dhaki__sum">${sum}</p>
+      <div class="dhaki__ractions"><button type="button" class="dhaki__addall" data-renew-on>🔁 ${esc(L.renewOn)}</button><button type="button" class="dhaki__toggle" data-toggle aria-expanded="false">${esc(L.viewList)}</button><button type="button" class="dhaki__later" data-renew-later>${esc(L.renewLater)}</button></div>
+      <div class="dhaki__renewopts" data-renew-opts hidden>
+        <fieldset><legend>${esc(L.renewDays)}</legend><div class="dhaki__wd">${[1, 2, 3, 4, 5, 6, 7].map((d) => `<button type="button" data-wd="${d}" aria-pressed="${days.includes(d)}" aria-label="${esc(L.wdNames[d])}">${esc(L.wdShort[d])}</button>`).join('')}</div></fieldset>
+        <label class="dhaki__slot"><span>${esc(L.renewSlot)}</span><select data-slot>${['am', 'noon', 'pm'].map((k) => `<option value="${k}"${R.slot === k ? ' selected' : ''}>${esc(L.slots[k])}</option>`).join('')}</select></label>
+      </div>
+      <ul class="dhaki__items" hidden>${list.map((x) => `<li data-ref="${esc(x.p.ref)}" data-pid="${esc(x.p.id)}"><div><span>${esc(pname(l, x.p))}</span>${x.p.unit ? `<small>${esc(x.p.unit)}</small>` : ''}</div>
+        <div class="dhaki__step"><button type="button" data-step="-1" aria-label="${esc(L.less)} · ${esc(pname(l, x.p))}">−</button><b class="tabular" data-qty aria-live="polite">${x.qty}</b><button type="button" data-step="1" aria-label="${esc(L.more)} · ${esc(pname(l, x.p))}">+</button></div>
+        <button type="button" class="dhaki__chip" data-rm aria-label="✕ ${esc(pname(l, x.p))}">✕</button></li>`).join('')}</ul>
+      <small class="dhaki__added" aria-live="polite"></small>
+    </article>`;
+  }
+
   function html(L, l, wx, where, a, alerts) {
     const date = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'Africa/Tunis', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
     let w = '';
@@ -609,7 +829,8 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       </div>`;
     }
     const rs = recos(L, l, wx, a, alerts, where);
-    const list = `<h3 class="dhaki__h">${esc(L.recos)}</h3>${rs.length ? `<div class="dhaki__recos">${rs.map((r) => recoHtml(L, l, r)).join('')}</div>` : `<p class="dhaki__empty">${esc(L.noEvents)}</p>`}`;
+    const rn = renewHtml(L, l, a);
+    const list = `<h3 class="dhaki__h">${esc(L.recos)}</h3>${rs.length || rn ? `<div class="dhaki__recos">${rs.filter((r) => r.id.startsWith('al-')).map((r) => recoHtml(L, l, r)).join('')}${rn}${rs.filter((r) => !r.id.startsWith('al-')).map((r) => recoHtml(L, l, r)).join('')}</div>` : `<p class="dhaki__empty">${esc(L.noEvents)}</p>`}`;
     let chart = '';
     if (a.count >= 3) {
       const max = Math.max(...a.byDay, 1), order = l === 'ar' ? [6, 0, 1, 2, 3, 4, 5] : [1, 2, 3, 4, 5, 6, 0];
@@ -621,9 +842,38 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       ? `${esc(L.srcOrders)} ${esc(L.srcWeather)} (<a href="https://api.met.no/" target="_blank" rel="noopener">api.met.no</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).`
       : esc(L.srcOrders);
     return `<header class="dhaki__head"><img src="${ROBOT}" alt="" width="56" height="56"><div><h2>أمين الذكي</h2><p>${esc(L.sub)}</p><small>${esc(date)}${wx ? ` · ${esc(fill(L.at, { p: place }))}` : ''}</small></div></header>
-      ${track}${w}${list}${weekHtml(L, a)}${chart}
+      ${track}${w}${list}${dailyHtml(L, l, a)}${weekHtml(L, a)}${chart}
       <a class="btn btn--gold btn--block dhaki__cta" href="#/catalog">${esc(L.order)} →</a>
       <p class="dhaki__src">${src}</p>`;
+  }
+
+  async function saveRenew(card, btn) {
+    const L2 = T[lang()], R = CTX.renew, msg = card.querySelector('.dhaki__added'), s = session();
+    if (!R || !s) return;
+    const weekdays = [...card.querySelectorAll('[data-wd][aria-pressed="true"]')].map((b) => Number(b.dataset.wd));
+    if (!weekdays.length) { msg.textContent = L2.renewNoDay; const opts = card.querySelector('[data-renew-opts]'); if (opts && opts.hidden) card.querySelector('[data-toggle]').click(); return; }
+    const items = [...card.querySelectorAll('.dhaki__items li')].map((li) => ({ product_id: li.dataset.pid, qty: Number(li.querySelector('[data-qty]').textContent) || 1 }));
+    const slot = (card.querySelector('[data-slot]') || {}).value || R.slot;
+    btn.disabled = true; const label = btn.textContent; btn.textContent = L2.renewSaving; msg.textContent = '';
+    try {
+      const r = await rpc(s, 'save_my_recurring', { p_id: null, p_data: { store_id: R.store, address_id: R.address, weekdays, slot, payment_method: 'cod', label: 'AMINE FIDELYS', items, is_active: true } });
+      const l2 = lang(), d = r && r.next_on ? new Intl.DateTimeFormat(l2 === 'ar' ? 'ar-TN' : l2 === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(r.next_on + 'T12:00:00Z')) : '';
+      msg.innerHTML = `${esc(fill(L2.renewDone, { d }))} <a href="#/account/recurring">${esc(L2.renewManage)}</a>`;
+      btn.textContent = '✓'; card.querySelectorAll('[data-toggle],[data-renew-later]').forEach((b) => { b.disabled = true; });
+      CTX.renew.show = false;
+    } catch (x) {
+      msg.textContent = L2.renewErr[x.message] || L2.renewErr.other; btn.disabled = false; btn.textContent = label;
+    }
+  }
+
+  // Visiteurs : lien visible vers la candidature livreur.
+  function mountJoin(home, hero, s) {
+    let j = document.getElementById('amine-join');
+    if (!home || !hero || s) { if (j) j.remove(); return; }
+    const l = lang(), L = T[l];
+    if (!j) { j = document.createElement('a'); j.id = 'amine-join'; j.className = 'dhaki-join'; j.href = '#/join/courier'; }
+    if (j.dataset.lang !== l) { j.innerHTML = `<span aria-hidden="true">🚚</span><span><b>${esc(L.courierCta)}</b><small>${esc(L.courierSub)}</small></span><span aria-hidden="true">${l === 'ar' ? '←' : '→'}</span>`; j.dataset.lang = l; j.dir = l === 'ar' ? 'rtl' : 'ltr'; }
+    if (j.previousElementSibling !== hero) hero.after(j);
   }
 
   let busy = false, lastKey = '';
@@ -633,6 +883,7 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
     const hero = document.querySelector('.app--client .hero-card');
     const existing = document.getElementById('amine-dhaki');
     const s = session();
+    mountJoin(home, hero, s);
     if (!home || !hero || !s) { if (existing && !home) existing.remove(); return; }
     const l = lang();
     let zone = null; try { zone = localStorage.getItem('amine.zone'); } catch {}
@@ -647,9 +898,17 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
         weather(where).catch(() => null),
         rpc(s, 'list_my_alerts', { p_lat: where.label || where.zone ? where.lat : null, p_lng: where.label || where.zone ? where.lng : null, p_zone: where.zone }).catch(() => []),
       ]);
+      const a = analyse(list);
+      CTX.renew = null;
+      const rItems = renewItems();
+      let later = 0; try { later = Number(localStorage.getItem('amine.fidelys.renew.later') || 0); } catch {}
+      if (later < Date.now() && a.renew.days.length && rItems.length >= 2 && a.renew.orders60 >= 4 && CTX.catalog && CTX.catalog.depot && where.id) {
+        const rec = await rpc(s, 'list_my_recurring').catch(() => null);
+        if (Array.isArray(rec) && !rec.some((r) => r.is_active)) CTX.renew = { show: true, items: rItems, days: a.renew.days, slot: a.renew.slot, store: CTX.catalog.depot.id, address: where.id };
+      }
       const hero2 = document.querySelector('.app--client .hero-card');
       if (!hero2) return;
-      const key = l + JSON.stringify([wx && wx.now, where.label, (list || []).length, (alerts || []).map((x) => x.id)]);
+      const key = l + JSON.stringify([wx && wx.now, where.label, (list || []).length, (alerts || []).map((x) => x.id), !!CTX.renew]);
       let el = document.getElementById('amine-dhaki');
       if (!el) {
         el = document.createElement('section'); el.id = 'amine-dhaki'; el.className = 'dhaki'; el.setAttribute('aria-label', 'أمين الذكي');
@@ -660,8 +919,16 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
           if (tg) {
             const ul = card.querySelector('.dhaki__items'), open = ul.hidden;
             ul.hidden = !open; tg.setAttribute('aria-expanded', String(open)); tg.textContent = open ? L2.hideList : L2.viewList;
+            const opts = card.querySelector('[data-renew-opts]'); if (opts) opts.hidden = !open;
             return;
           }
+          const wdb = ev.target.closest('[data-wd]');
+          if (wdb) { wdb.setAttribute('aria-pressed', String(wdb.getAttribute('aria-pressed') !== 'true')); return; }
+          const rm = ev.target.closest('[data-rm]');
+          if (rm) { rm.closest('li').remove(); return; }
+          if (ev.target.closest('[data-renew-later]')) { try { localStorage.setItem('amine.fidelys.renew.later', String(Date.now() + 14 * 864e5)); } catch {} CTX.renew = null; card.remove(); return; }
+          const on = ev.target.closest('[data-renew-on]');
+          if (on) { saveRenew(card, on); return; }
           const st = ev.target.closest('[data-step]');
           if (st) {
             const q = st.parentElement.querySelector('[data-qty]');
@@ -677,7 +944,7 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
           if (ok) (one || all).disabled = true;
         });
       }
-      if (key !== lastKey || !el.innerHTML) { el.innerHTML = html(T[l], l, wx, where, analyse(list), alerts); lastKey = key; }
+      if (key !== lastKey || !el.innerHTML) { el.innerHTML = html(T[l], l, wx, where, a, alerts); lastKey = key; }
       el.dataset.lang = l; el.dataset.zone = String(zone); el.dir = l === 'ar' ? 'rtl' : 'ltr';
       if (el.previousElementSibling !== hero2) hero2.after(el);
     } catch (e) { /* la carte est facultative : l'accueil reste utilisable */ }
@@ -689,6 +956,460 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['lang'] });
   addEventListener('hashchange', schedule);
   addEventListener('storage', schedule);
+  schedule();
+})();
+</script><script id="amine-ctl-admin-js">// Contrôle interne (administration) :
+// - « Aller à… » sur toutes les pages #/admin : recherche d'une page, d'un client ou d'une commande, raccourcis ;
+// - sur le tableau de bord : ventes du jour (admin_dashboard), prix à vérifier et modifiables
+//   (admin_price_check / admin_set_product_price, comparés au catalogue de référence AMINE),
+//   ventes flash avec durée au choix (merchant_* : l'administrateur agit pour le dépôt), commandes du jour.
+(() => {
+  const CFG = JSON.parse(document.getElementById('amine-config').textContent);
+  const REF = {"thon-huile-olive-1-kg":[31000,"izy"],"thon-huile-vegetale-1-kg":[27950,"izy"],"huile-olive-5l":[67750,"izy~"],"huile-vegetale-5-l":[20900,"carrefour"],"huile-friture-5-l":[21580,"izy"],"huile-mais-5-l":[21880,"carrefour"],"huile-colza-5-l":[20900,"carrefour"],"huile-tournesol-1-8-l":[9950,"izy"],"concentre-tomate-800-g":[4420,"izy"],"tomates-concassees-400-g":[2200,"carrefour"],"tomates-pelees-400-g":[2090,"carrefour"],"escalope-poulet-kg":[19000,"carrefour"],"blanc-poulet-fermier":[30900,"carrefour"],"poulet-entier":[8950,"izy"],"poulet-pret-cuire-kg":[9000,"carrefour"],"oeufs-jaune-orange-30":[11490,"carrefour"],"oeufs-jaune-jaune-30":[11680,"carrefour"],"oeufs-frais-30":[12550,"carrefour"],"oeufs-fermiers-30":[24550,"carrefour"],"oeufs-omega3-30":[14490,"carrefour"],"mozzarella-250-g":[9950,"izy"],"mozzarella-rapee-500-g":[20700,"izy"],"mozzarella-tranches-10-tranches":[4550,"izy"],"rape-4-fromages-1-kg":[41500,"izy"],"emmental-rape":[34900,"izy"],"tranches-burger-20-tranches":[8550,"izy"],"tranches-croque-20-tranches":[8400,"izy"],"fromage-triangles-48-portions":[12990,"carrefour"],"fromage-carres-12-carres":[4890,"carrefour"],"gouda":[47520,"izy~"],"emmental":[32000,"carrefour"],"gruyere":[63200,"carrefour"],"farine-10-kg":[6680,"izy"],"farine-pizza-1-kg":[2350,"izy"],"sauce-pizza-400-g":[1950,"izy"],"spaghetti-500-g":[410,"izy"],"coudes-500-g":[410,"izy"],"plumes-500-g":[430,"carrefour"],"couscous-fin-1-kg":[795,"izy"],"couscous-moyen-1-kg":[795,"izy"],"sel-fin-1-kg":[600,"izy"],"chorba-frik-250-g":[1370,"carrefour"],"langue-oiseau-500-g":[410,"izy"],"eau-gazeuse-0-5-l":[450,"carrefour"],"eau-gazeuse-1-l":[630,"carrefour"],"javel-3-l":[4490,"carrefour"],"liquide-vaisselle-580-ml":[3190,"carrefour"],"creme-recurer-500-ml":[4490,"carrefour"],"lessive-poudre-1-kg":[4290,"carrefour"],"eponges-recurer-4":[3600,"izy"],"cuisse-poulet-kg":[11500,"carrefour"],"blanc-poulet-kg":[6890,"carrefour"],"escalope-dinde-kg":[18000,"carrefour"],"thon-vegetale-400-g":[9500,"carrefour"],"thon-olive-160-g":[6730,"carrefour"],"huile-olive-extra-1-l":[17010,"carrefour"],"huile-tournesol-5-l":[24550,"carrefour"],"fondu-tartiner-16-portions":[4900,"carrefour"],"blanc-fondu-8-portions":[4340,"carrefour"],"jus-orange-1-l":[2990,"carrefour"],"boisson-gazeuse-citron-vert-1-l":[2390,"carrefour"],"lasagnes-500-g":[6990,"carrefour"],"tagliatelle-250-g":[1310,"carrefour"],"papillons-500-g":[1040,"carrefour"],"couscous-complet-1-kg":[1490,"carrefour"],"detartrant-wc-500-ml":[3490,"carrefour"],"bloc-wc-50-g":[3990,"carrefour"],"essuie-tout-rouleau":[3790,"carrefour"],"fromage-cubes-salade":[13690,"carrefour"],"ricotta":[16400,"izy~"],"buchette-vache":[11090,"carrefour"],"beurre":[8000,"webdo"],"camembert-125-g":[10990,"carrefour"],"sicilien-80-g":[4680,"carrefour"],"ricotta-180-g":[3620,"carrefour"],"fromage-frais-tartiner-120-g":[3050,"carrefour"],"parmesan-150-g":[30000,"carrefour"],"fromage-bleu-kg":[69400,"carrefour"],"brie-200-g":[15180,"carrefour"],"fromage-blanc-300-g":[7580,"carrefour"],"poulet-hache":[17000,"est"],"ailes-poulet-kg":[10200,"carrefour"],"pilons-poulet-kg":[16450,"carrefour"],"foie-poulet-kg":[20190,"carrefour"],"dindonneau-kg":[10950,"carrefour"],"cuisse-dinde-kg":[16450,"carrefour"],"vermicelle":[810,"izy~"],"coquillettes-500-g":[410,"izy~"],"mhamsa-500-g":[410,"carrefour"],"escargots-500-g":[410,"carrefour"],"boite-pizza":[50000,"est"],"boite-repas":[25000,"est"],"barquette-alu":[20000,"est"],"papier-alu":[30000,"est"],"film-alimentaire":[20000,"est"],"sac-kraft":[10000,"est"],"gobelet":[7000,"est"],"barquette-couvercle":[9000,"est"],"pot-sauce":[6000,"est"],"serviettes":[10000,"est"],"couverts":[10000,"est"],"sacs-poubelle":[6150,"izy"],"desinfectant":[15500,"izy"],"javel":[5350,"izy"],"nettoyant-vitres":[15000,"est"],"raclette-sol":[3900,"carrefour"],"nettoyant-salle-bain-450-ml":[4090,"carrefour"],"insecticide-300-ml":[3990,"carrefour"],"lavettes-3":[3500,"carrefour"],"pelle-balayette":[2400,"carrefour"],"brosse-balai":[2900,"carrefour"],"eau-minerale-0-5-l":[360,"carrefour"],"eau-minerale-1-5-l":[600,"carrefour"],"eau-minerale-6-l":[2340,"carrefour"],"cola-1-5-l":[3190,"carrefour"],"cola-24-cl":[1290,"carrefour"],"cola-sans-sucre-24-cl":[1250,"carrefour"],"boisson-gazeuse-orange-1-l":[2310,"carrefour"],"boisson-gazeuse-orange-24-cl":[1290,"carrefour"],"boisson-gazeuse-pomme-1-l":[2380,"carrefour"],"boisson-gazeuse-pomme-24-cl":[1290,"carrefour"],"boisson-gazeuse-citron-1-l":[2380,"carrefour"],"boisson-gazeuse-citron-24-cl":[1250,"carrefour"],"boisson-gazeuse-citron-vert-24-cl":[1290,"carrefour"],"boisson-gazeuse-grenadine-0-9-l":[2890,"carrefour"],"boisson-gazeuse-cassis-24-cl":[1330,"carrefour"],"boisson-energisante-25-cl":[3830,"carrefour"],"citronnade-1-l":[4900,"carrefour"],"sardines-huile-vegetale-125-g":[3100,"izy"],"sardines-huile-olive-125-g":[2730,"carrefour"],"sardines-tomate-125-g":[2360,"carrefour"],"anchois":[16500,"carrefour"],"harissa-380-g":[3190,"carrefour"],"tomates-sechees":[23900,"carrefour"],"tomates-sechees-marinees":[8490,"carrefour"],"fromage-fondu-rape-280-g":[9500,"izy"],"emmental-rape-320-g":[10500,"izy"],"emmental-cubes":[7890,"carrefour"],"rape-sicilien":[56300,"carrefour"],"steak-dinde-tunisienne":[22900,"carrefour"],"steak-dinde-jardiniere":[22900,"carrefour"],"escalope-dinde-fumee":[51500,"carrefour"],"salade-fruits-mer":[13990,"carrefour"]}; // ref → [prix de référence en millimes, source]
+  const T = {
+    fr: {
+      go: 'Aller à…', goHint: 'Page, client, code de commande… (Ctrl K)', goNone: 'Aucun résultat.', pages: 'Pages', clients: 'Clients', orders: 'Commandes',
+      openOrder: 'Ouvrir la commande {c}', searching: 'Recherche…',
+      quick: { neworder: '+ Commande', orders: 'Commandes', clients: 'Clients', products: 'Produits', prices: 'Prix', flash: 'Vente flash', promos: 'Codes promo', recurring: 'Récurrences' },
+      p: {
+        dashboard: 'Tableau de bord', orders: 'Commandes', neworder: 'Nouvelle commande', clients: 'Clients', products: 'Produits du dépôt (ajouter, modifier)',
+        stock: 'Stock du dépôt', prices: 'Prix à vérifier', flash: 'Ventes flash', depotflash: 'Ventes flash du dépôt', promotions: 'Codes promo', loyalty: 'Fidélité (AMINE FIDELYS)',
+        recurring: 'Commandes récurrentes', couriers: 'Livreurs', cash: 'Espèces des livreurs', routes: 'Tournées', depots: 'Dépôts', zones: 'Zones de livraison',
+        catalog: 'Catalogue de référence', invoices: 'Factures', billing: 'Facturation', finance: 'Finances', complaints: 'Réclamations', prospects: 'Prospects',
+        whatsapp: 'WhatsApp', settings: 'Paramètres', audit: 'Journal', join: 'Page « Devenir livreur »',
+      },
+      title: 'Contrôle interne', today: 'Aujourd’hui', vsYesterday: 'vs hier', ordersK: 'Commandes', revenue: 'Ventes livrées', basket: 'Panier moyen', clientsK: 'Clients',
+      inProgress: 'En cours maintenant', daily: 'Ventes jour par jour (14 jours)', day: 'Jour', nOrders: 'Commandes', delivered: 'Livrées', cancelled: 'Annulées',
+      status: { placed: 'Nouvelles', accepted: 'Acceptées', preparing: 'En préparation', ready: 'Prêtes', picked_up: 'En livraison', delivered: 'Livrée', cancelled: 'Annulée', rejected: 'Refusée', scheduled: 'Programmées', waiting_courier: 'Sans livreur' },
+      tabs: { prices: 'Prix à vérifier', flash: 'Ventes flash', orders: 'Commandes du jour' },
+      // Prix
+      toCheck: 'À vérifier', all: 'Tous', searchProduct: 'Chercher un produit…', product: 'Produit', price: 'Prix', ref: 'Référence', gap: 'Écart', cost: 'Coût d’achat', margin: 'Marge', newPrice: 'Nouveau prix (DT)',
+      save: 'Enregistrer', saved: 'Enregistré', confirm: 'Confirmer {d}', align: 'Prendre la référence', loading: 'Chargement…',
+      flags: { gap: 'Écart de {d} avec le catalogue de référence', loss: 'Vendu sous le coût d’achat', low: 'Marge faible ({m})', client: 'Un prix client négocié est sous le coût', flash: 'Vente flash en cours à {p}', off: 'Indisponible' },
+      noCost: 'coût non saisi', okAll: 'Aucun prix à vérifier : tout est cohérent avec le catalogue de référence.', sold: '{n} vendus en 30 j',
+      refNote: 'Référence : catalogue AMINE (prix du marché tunisien relevés produit par produit). Un écart de 15 % ou plus, une vente à perte ou une marge sous 5 % sont signalés. Chaque modification est enregistrée dans le Journal.',
+      err: { tiers: 'Un prix par quantité est égal ou plus haut que ce prix : modifiez d’abord les paliers dans la fiche produit.', flash: 'Une vente flash en cours est à ce prix ou plus : arrêtez-la d’abord.', price: 'Prix invalide (au moins 0,010 DT).', cost_price: 'Coût invalide.', generic: 'Échec : {e}' },
+      // Flash
+      newFlash: 'Nouvelle vente flash', depot: 'Dépôt', pickProduct: 'Produit (tapez pour chercher)', discount: 'Réduction', flashPrice: 'Prix flash (DT)', regular: 'au lieu de {p}',
+      start: 'Début', startNow: 'Maintenant', startAt: 'Programmer', duration: 'Durée', endAt: 'Date de fin', hours: '{n} h', days: '{n} jours', custom: 'Autre…',
+      maxUnits: 'Quantité totale (facultatif)', perOrder: 'Max. par commande (facultatif)', notify: 'Prévenir les restaurants (notification, une seule fois)',
+      launch: 'Lancer la vente flash', launched: 'Vente flash lancée : les restaurants la voient dans le catalogue avec le compte à rebours.', notified: '{n} restaurants prévenus.',
+      noFlash: 'Aucune vente flash pour le moment.', stop: 'Arrêter', stopped: 'Vente flash arrêtée.', notifyNow: 'Prévenir', endsIn: 'se termine dans {t}', startsIn: 'commence dans {t}', endedAt: 'terminée le {d}',
+      soldOf: '{s} vendus / {m}', soldN: '{s} vendus', perOrderMax: 'max. {n} par commande', states: { live: 'En cours', upcoming: 'Programmée', ended: 'Terminée', soldout: 'Épuisée', stopped: 'Arrêtée' },
+      ferr: { product: 'Choisissez un produit de la liste.', price: 'Le prix flash doit être plus bas que le prix habituel.', end: 'La fin doit être après le début (15 jours maximum).', FLASH_OVERLAP: 'Ce produit a déjà une vente flash sur cette période.', FLASH_PRICE_TOO_HIGH: 'Le prix flash doit être plus bas que le prix habituel.', FLASH_ALREADY_NOTIFIED: 'Les restaurants ont déjà été prévenus.' },
+      flashNote: 'La vente est créée au nom du dépôt choisi. Pendant la vente, le prix flash s’applique automatiquement dans le panier des restaurants.',
+      // Commandes
+      noOrders: 'Aucune commande aujourd’hui pour le moment.', code: 'Code', client: 'Client', time: 'Heure', total: 'Total', manage: 'Gérer toutes les commandes →', open: 'Ouvrir',
+    },
+    ar: {
+      go: 'امشي لـ…', goHint: 'صفحة، حريف، كود طلبية… (Ctrl K)', goNone: 'ما فما حتى نتيجة.', pages: 'الصفحات', clients: 'الحرفاء', orders: 'الطلبيات',
+      openOrder: 'حلّ الطلبية {c}', searching: 'قاعد يلوّج…',
+      quick: { neworder: '+ طلبية', orders: 'الطلبيات', clients: 'الحرفاء', products: 'المنتوجات', prices: 'الأسوام', flash: 'بيع خاطف', promos: 'أكواد التخفيض', recurring: 'المتكررة' },
+      p: {
+        dashboard: 'لوحة القيادة', orders: 'الطلبيات', neworder: 'طلبية جديدة', clients: 'الحرفاء', products: 'منتوجات المخزن (زيد، بدّل)',
+        stock: 'ستوك المخزن', prices: 'أسوام للتثبّت', flash: 'البيع الخاطف', depotflash: 'البيع الخاطف متاع المخزن', promotions: 'أكواد التخفيض', loyalty: 'الولاء (AMINE FIDELYS)',
+        recurring: 'الطلبيات المتكررة', couriers: 'الليفرورية', cash: 'فلوس الليفرورية', routes: 'الجولات', depots: 'المخازن', zones: 'مناطق التوصيل',
+        catalog: 'الكتالوج المرجعي', invoices: 'الفواتير', billing: 'الفوترة', finance: 'المالية', complaints: 'الشكاوي', prospects: 'حرفاء محتملين',
+        whatsapp: 'واتساب', settings: 'الإعدادات', audit: 'السجل', join: 'صفحة «ولّي ليفرور»',
+      },
+      title: 'المراقبة الداخلية', today: 'اليوم', vsYesterday: 'مقارنة بالبارح', ordersK: 'الطلبيات', revenue: 'المبيعات الموصّلة', basket: 'معدّل السلة', clientsK: 'الحرفاء',
+      inProgress: 'قاعدين يتعملو توا', daily: 'المبيعات نهار بنهار (14 يوم)', day: 'النهار', nOrders: 'الطلبيات', delivered: 'توصلت', cancelled: 'تبطلت',
+      status: { placed: 'جديدة', accepted: 'مقبولة', preparing: 'تتحضّر', ready: 'حاضرة', picked_up: 'في الطريق', delivered: 'توصلت', cancelled: 'تبطلت', rejected: 'مرفوضة', scheduled: 'مبرمجة', waiting_courier: 'بلا ليفرور' },
+      tabs: { prices: 'أسوام للتثبّت', flash: 'البيع الخاطف', orders: 'طلبيات اليوم' },
+      toCheck: 'للتثبّت', all: 'الكل', searchProduct: 'لوّج على منتوج…', product: 'المنتوج', price: 'السوم', ref: 'المرجع', gap: 'الفرق', cost: 'سوم الشراء', margin: 'الهامش', newPrice: 'سوم جديد (د)',
+      save: 'سجّل', saved: 'تسجّل', confirm: 'أكّد {d}', align: 'خوذ المرجع', loading: 'قاعد يحمّل…',
+      flags: { gap: 'فرق {d} مع الكتالوج المرجعي', loss: 'يتباع تحت سوم الشراء', low: 'هامش ضعيف ({m})', client: 'سوم حريف متفاهم عليه تحت سوم الشراء', flash: 'بيع خاطف توا بـ {p}', off: 'موش متوفر' },
+      noCost: 'سوم الشراء موش مكتوب', okAll: 'حتى سوم للتثبّت: الكل متماشي مع الكتالوج المرجعي.', sold: '{n} تباعو في 30 يوم',
+      refNote: 'المرجع: كتالوج أمين (أسوام السوق التونسية منتوج بمنتوج). فرق 15٪ ولا أكثر، بيع بالخسارة ولا هامش تحت 5٪ يتعلّمو. كل تبديل يتسجّل في السجل.',
+      err: { tiers: 'فما سوم حسب الكمية مساوي ولا أكثر من السوم هذا: بدّل الدرجات في بطاقة المنتوج قبل.', flash: 'فما بيع خاطف توا بالسوم هذا ولا أكثر: وقّفو قبل.', price: 'سوم غالط (0,010 د على الأقل).', cost_price: 'سوم شراء غالط.', generic: 'ما نجحش: {e}' },
+      newFlash: 'بيع خاطف جديد', depot: 'المخزن', pickProduct: 'المنتوج (اكتب باش تلوّج)', discount: 'التخفيض', flashPrice: 'السوم الخاطف (د)', regular: 'عوض {p}',
+      start: 'البداية', startNow: 'توا', startAt: 'برمج', duration: 'المدة', endAt: 'تاريخ النهاية', hours: '{n} س', days: '{n} أيام', custom: 'آخر…',
+      maxUnits: 'الكمية الكل (اختياري)', perOrder: 'أقصى حد في الطلبية (اختياري)', notify: 'نبّه المطاعم (إشعار، مرة وحدة)',
+      launch: 'ابدا البيع الخاطف', launched: 'البيع الخاطف بدا: المطاعم يشوفوه في الكتالوج مع العدّ التنازلي.', notified: '{n} مطاعم تنبّهو.',
+      noFlash: 'حتى بيع خاطف للتو.', stop: 'وقّف', stopped: 'البيع الخاطف توقّف.', notifyNow: 'نبّه', endsIn: 'يوفى بعد {t}', startsIn: 'يبدا بعد {t}', endedAt: 'وفى في {d}',
+      soldOf: '{s} تباعو / {m}', soldN: '{s} تباعو', perOrderMax: 'أقصى {n} في الطلبية', states: { live: 'خدّام', upcoming: 'مبرمج', ended: 'وفى', soldout: 'وفات السلعة', stopped: 'موقّف' },
+      ferr: { product: 'اختار منتوج من القائمة.', price: 'السوم الخاطف لازم يكون أقل من السوم العادي.', end: 'النهاية لازم بعد البداية (15 يوم أقصى حد).', FLASH_OVERLAP: 'المنتوج هذا عندو بيع خاطف في نفس الوقت.', FLASH_PRICE_TOO_HIGH: 'السوم الخاطف لازم يكون أقل من السوم العادي.', FLASH_ALREADY_NOTIFIED: 'المطاعم تنبّهو من قبل.' },
+      flashNote: 'البيع يتعمل باسم المخزن المختار. وقت البيع، السوم الخاطف يتطبّق وحدو في سلة المطاعم.',
+      noOrders: 'حتى طلبية اليوم للتو.', code: 'الكود', client: 'الحريف', time: 'الوقت', total: 'المجموع', manage: 'تصرّف في الطلبيات الكل ←', open: 'حلّ',
+    },
+  };
+  T.en = T.fr;
+  const PAGES = [
+    ['dashboard', '#/admin', '🏠'], ['orders', '#/admin/orders', '🧾'], ['neworder', '#/admin/orders/new', '➕'], ['clients', '#/admin/clients', '👥'],
+    ['products', '#/depot/{d}/products', '📦'], ['stock', '#/depot/{d}/stock', '🗄️'], ['prices', '#/admin?ctl=prix', '🏷️'], ['flash', '#/admin?ctl=flash', '⚡'],
+    ['depotflash', '#/depot/{d}/flash', '⚡'], ['promotions', '#/admin/promotions', '％'], ['loyalty', '#/admin/loyalty', '🎁'], ['recurring', '#/admin/recurring', '🔁'],
+    ['couriers', '#/admin/couriers', '🛵'], ['cash', '#/admin/cash', '💵'], ['routes', '#/admin/routes', '🗺️'], ['depots', '#/admin/depots', '🏬'], ['zones', '#/admin/zones', '📍'],
+    ['catalog', '#/admin/catalog', '📚'], ['invoices', '#/admin/invoices', '📄'], ['billing', '#/admin/billing', '💳'], ['finance', '#/admin/finance', '📊'],
+    ['complaints', '#/admin/complaints', '⚠️'], ['prospects', '#/admin/prospects', '🎯'], ['whatsapp', '#/admin/whatsapp', '💬'], ['settings', '#/admin/settings', '⚙️'],
+    ['audit', '#/admin/audit', '📜'], ['join', '#/join/courier', '🚚'],
+  ];
+  const QUICK = [['neworder', '#/admin/orders/new'], ['orders', '#/admin/orders'], ['clients', '#/admin/clients'], ['products', '#/depot/{d}/products'], ['prices', '#/admin?ctl=prix'], ['flash', '#/admin?ctl=flash'], ['promos', '#/admin/promotions'], ['recurring', '#/admin/recurring']];
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const fill = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => v[k] ?? '');
+  const lang = () => { const l = (document.documentElement.lang || 'fr').slice(0, 2); return T[l] ? l : 'fr'; };
+  const L = () => T[lang()];
+  const session = () => { try { const s = JSON.parse(localStorage.getItem('amine-auth') || 'null'); return s && s.access_token ? s : null; } catch { return null; } };
+  const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const money = (m) => {
+    const v = Math.round(m || 0), int = String(Math.floor(Math.abs(v) / 1000)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    return `${v < 0 ? '−' : ''}DT ${int}.${String(Math.abs(v) % 1000).padStart(3, '0')}`;
+  };
+  const pct = (x) => `${x > 0 ? '+' : x < 0 ? '−' : ''}${Math.abs(Math.round(x))} %`;
+  const pc = (x) => `${x < 0 ? '−' : ''}${Math.abs(Math.round(x))} %`;
+  const toMil = (s) => { const v = Number(String(s || '').replace(/\s/g, '').replace(',', '.')); return Number.isFinite(v) && v > 0 ? Math.round(v * 1000) : null; };
+  const dt = (m) => (m / 1000).toFixed(3);
+  const loc = () => (lang() === 'ar' ? 'ar-TN' : lang() === 'en' ? 'en-GB' : 'fr-TN');
+  const tunisDay = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Tunis' }).format(d);
+  const pname = (p) => (lang() === 'ar' && p.name_ar) || p.name;
+
+  class RpcError extends Error { constructor(m, d) { super(m); this.detail = d; } }
+  async function rpc(name, body, ms = 12000) {
+    const s = session(), c = new AbortController(), id = setTimeout(() => c.abort(), ms);
+    try {
+      const r = await fetch(`${CFG.supabaseUrl}/rest/v1/rpc/${name}`, {
+        method: 'POST', signal: c.signal,
+        headers: { apikey: CFG.supabaseKey, ...(s ? { Authorization: `Bearer ${s.access_token}` } : {}), 'Content-Type': 'application/json' },
+        body: JSON.stringify(body || {}),
+      });
+      const j = await r.json().catch(() => null);
+      if (!r.ok) throw new RpcError((j && j.message) || `HTTP ${r.status}`, j && j.details);
+      return j;
+    } finally { clearTimeout(id); }
+  }
+
+  // État partagé
+  const S = { depots: null, depot: null, dash1: null, dash14: null, tab: 'prices', prices: null, filter: 'check', q: '', flash: null, orders: null, msg: {}, confirm: {}, busy: {}, draft: {}, keep: new Set() };
+  const depotId = () => S.depot && S.depot.id;
+  const route = (r) => r.replace('{d}', depotId() || '');
+  async function loadDepots() {
+    if (S.depots) return;
+    try { const d = await rpc('admin_depots', { p_status: 'active' }); S.depots = Array.isArray(d) ? d : []; } catch { S.depots = []; }
+    if (!S.depot) S.depot = S.depots[0] || null;
+  }
+
+  /* ---------- « Aller à… » (toutes les pages admin) ---------- */
+  let goSeq = 0;
+  function goHtml() {
+    const l = L();
+    return `<div class="ctl-go__row"><label class="ctl-go__field"><span aria-hidden="true">🔎</span><span class="ctl-sr">${esc(l.go)}</span>
+      <input type="search" data-go placeholder="${esc(l.goHint)}" autocomplete="off" aria-controls="ctl-go-res" aria-expanded="false"></label>
+      <nav class="ctl-go__quick" aria-label="${esc(l.go)}">${QUICK.filter(([, r]) => !r.includes('{d}') || depotId()).map(([k, r]) => `<a href="${esc(route(r))}">${esc(l.quick[k])}</a>`).join('')}</nav></div>
+      <div class="ctl-go__res" id="ctl-go-res" role="listbox" hidden></div>`;
+  }
+  async function goSearch(box, q) {
+    const l = L(), res = box.querySelector('.ctl-go__res'), input = box.querySelector('[data-go]');
+    const seq = ++goSeq, fq = fold(q.trim());
+    if (!fq) { res.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
+    const pages = PAGES.filter(([k, r]) => (!r.includes('{d}') || depotId()) && fold(l.p[k] + ' ' + k).includes(fq)).slice(0, 8);
+    const code = /^[a-z0-9]{5,10}$/i.test(q.trim()) && /\d/.test(q) ? q.trim().toUpperCase() : null;
+    const draw = (clients, orders, wait) => {
+      if (seq !== goSeq) return;
+      const sec = (title, items) => (items.length ? `<p class="ctl-go__h">${esc(title)}</p>${items.join('')}` : '');
+      const a = (href, ico, txt, sub) => `<a role="option" href="${esc(href)}"><span aria-hidden="true">${ico}</span><span>${esc(txt)}${sub ? `<small>${esc(sub)}</small>` : ''}</span></a>`;
+      const html = sec(l.pages, pages.map(([k, r, i]) => a(route(r), i, l.p[k])))
+        + (code ? sec(l.orders, [a(`#/admin/orders/${code}`, '🧾', fill(l.openOrder, { c: code }))]) : '')
+        + sec(l.orders, (orders || []).slice(0, 5).map((o) => a(`#/admin/orders/${o.code}`, '🧾', `${o.code} · ${o.client || ''}`, `${l.status[o.status] || o.status} · ${money(o.total)}`)))
+        + sec(l.clients, (clients || []).slice(0, 6).map((c) => a(`#/admin/clients/${c.id}`, '👤', c.business_name || c.full_name || c.email || c.phone || '—', [c.full_name, c.phone].filter(Boolean).join(' · '))));
+      res.innerHTML = html || `<p class="ctl-go__none">${esc(wait ? l.searching : l.goNone)}</p>`;
+      res.hidden = false; input.setAttribute('aria-expanded', 'true');
+    };
+    draw(null, null, fq.length >= 2);
+    if (fq.length < 2) return;
+    await new Promise((r) => setTimeout(r, 250));
+    if (seq !== goSeq) return;
+    const [cl, or] = await Promise.all([
+      rpc('admin_clients', { p_query: q.trim(), p_role: null, p_limit: 6 }).catch(() => null),
+      rpc('admin_orders', { p_query: q.trim(), p_limit: 5 }).catch(() => null),
+    ]);
+    const list = (x) => (Array.isArray(x) ? x : x && Array.isArray(x.items) ? x.items : []);
+    draw(list(cl), list(or), false);
+  }
+  function mountGo(content) {
+    let box = document.getElementById('amine-ctl-go');
+    if (!box) {
+      box = document.createElement('div'); box.id = 'amine-ctl-go'; box.className = 'ctl-go';
+      box.innerHTML = goHtml(); box.dataset.lang = lang();
+      box.addEventListener('input', (e) => { if (e.target.matches('[data-go]')) goSearch(box, e.target.value); });
+      box.addEventListener('keydown', (e) => {
+        const res = box.querySelector('.ctl-go__res');
+        if (e.key === 'Escape') { res.hidden = true; e.target.blur(); }
+        if (e.key === 'Enter' && e.target.matches('[data-go]')) { const first = res.querySelector('a'); if (first) { e.preventDefault(); location.hash = first.getAttribute('href').slice(1); } }
+        if (e.key === 'ArrowDown') { const items = [...res.querySelectorAll('a')], i = items.indexOf(document.activeElement); if (items.length) { e.preventDefault(); items[Math.min(items.length - 1, i + 1)].focus(); } }
+        if (e.key === 'ArrowUp') { const items = [...res.querySelectorAll('a')], i = items.indexOf(document.activeElement); if (i > 0) { e.preventDefault(); items[i - 1].focus(); } else if (i === 0) { e.preventDefault(); box.querySelector('[data-go]').focus(); } }
+      });
+      box.addEventListener('click', (e) => { if (e.target.closest('.ctl-go__res a')) { box.querySelector('.ctl-go__res').hidden = true; box.querySelector('[data-go]').value = ''; } });
+      document.addEventListener('click', (e) => { if (!box.contains(e.target)) { const r = box.querySelector('.ctl-go__res'); if (r) r.hidden = true; } });
+      loadDepots().then(() => { box.querySelector('.ctl-go__quick').outerHTML = goHtml().match(/<nav[\s\S]*<\/nav>/)[0]; });
+    }
+    if (box.dataset.lang !== lang()) { box.innerHTML = goHtml(); box.dataset.lang = lang(); }
+    if (content.firstElementChild !== box) content.prepend(box);
+    return box;
+  }
+  addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { const i = document.querySelector('#amine-ctl-go [data-go]'); if (i) { e.preventDefault(); i.focus(); i.select(); } }
+  });
+
+  /* ---------- Tableau de bord : contrôle interne ---------- */
+  let root = null;
+  function kpi(label, cur, prev, fmt) {
+    const d = prev > 0 ? ((cur - prev) / prev) * 100 : null;
+    return `<div class="ctl-kpi"><small>${esc(label)}</small><b class="tabular">${fmt(cur)}</b>${d !== null ? `<small class="tabular ${d > 0 ? 'is-up' : d < 0 ? 'is-down' : ''}">${pct(d)} ${esc(L().vsYesterday)}</small>` : `<small class="ctl-muted">${esc(L().vsYesterday)} : ${fmt(prev)}</small>`}</div>`;
+  }
+  function todayHtml() {
+    const l = L(), d = S.dash1;
+    if (!d) return `<p class="ctl-muted">${esc(l.loading)}</p>`;
+    const c = d.current || {}, p = d.previous || {}, live = d.live || {};
+    const liveKeys = ['placed', 'accepted', 'preparing', 'ready', 'picked_up', 'waiting_courier'].filter((k) => live[k]);
+    const series = ((S.dash14 && S.dash14.series) || []).slice().reverse();
+    const max = Math.max(1, ...series.map((x) => x.revenue || 0));
+    const dfmt = new Intl.DateTimeFormat(loc(), { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' });
+    return `<div class="ctl-kpis">${kpi(l.ordersK, c.orders || 0, p.orders || 0, (v) => String(v))}${kpi(l.revenue, c.revenue || 0, p.revenue || 0, money)}${kpi(l.basket, c.avg_basket || 0, p.avg_basket || 0, money)}${kpi(l.clientsK, c.clients || 0, p.clients || 0, (v) => String(v))}</div>
+      ${liveKeys.length ? `<p class="ctl-live"><small>${esc(l.inProgress)} :</small> ${liveKeys.map((k) => `<a href="#/admin/orders" class="ctl-pill">${esc(l.status[k])} <b class="tabular">${live[k]}</b></a>`).join('')}</p>` : ''}
+      ${series.length ? `<details class="ctl-daily"><summary>${esc(l.daily)}</summary><table><thead><tr><th>${esc(l.day)}</th><th>${esc(l.nOrders)}</th><th>${esc(l.revenue)}</th><th aria-hidden="true"></th></tr></thead><tbody>
+        ${series.map((x) => `<tr${x.day === d.today ? ' class="is-today"' : ''}><td>${esc(x.day === d.today ? l.today : dfmt.format(new Date(x.day + 'T12:00:00Z')))}</td><td class="tabular">${x.orders}</td><td class="tabular">${money(x.revenue)}</td><td aria-hidden="true"><span class="ctl-bar" style="width:${Math.round(((x.revenue || 0) / max) * 100)}%"></span></td></tr>`).join('')}
+      </tbody></table></details>` : ''}`;
+  }
+
+  // Prix
+  function checkProduct(p) {
+    const flags = [], l = L(), r = REF[p.ref];
+    const gap = r ? ((p.price - r[0]) / r[0]) * 100 : null;
+    if (gap !== null && Math.abs(gap) >= 15) flags.push(['gap', fill(l.flags.gap, { d: pct(gap) })]);
+    if (p.cost_price != null) {
+      if (p.price < p.cost_price) flags.push(['loss', l.flags.loss]);
+      else if ((p.price - p.cost_price) / p.price < 0.05) flags.push(['low', fill(l.flags.low, { m: pc(((p.price - p.cost_price) / p.price) * 100) })]);
+      if (p.min_client_price != null && p.min_client_price < p.cost_price) flags.push(['client', l.flags.client]);
+    }
+    const info = [];
+    if (p.flash_price != null) info.push(fill(l.flags.flash, { p: money(p.flash_price) }));
+    if (!p.is_available) info.push(l.flags.off);
+    return { flags, info, gap, ref: r };
+  }
+  function pricesHtml() {
+    const l = L();
+    if (!S.prices) return `<p class="ctl-muted">${esc(l.loading)}</p>`;
+    const rows = S.prices.map((p) => ({ p, c: checkProduct(p) }));
+    const toCheck = rows.filter((x) => x.c.flags.length);
+    const q = fold(S.q);
+    const shown = (S.filter === 'check' ? rows.filter((x) => x.c.flags.length || S.keep.has(x.p.id)) : rows).filter((x) => !q || fold(`${x.p.name} ${x.p.name_ar || ''} ${x.p.ref}`).includes(q));
+    const head = `<div class="ctl-bar-row"><div class="ctl-seg" role="group">
+        <button type="button" data-filter="check" aria-pressed="${S.filter === 'check'}">${esc(l.toCheck)} <b class="tabular">${toCheck.length}</b></button>
+        <button type="button" data-filter="all" aria-pressed="${S.filter === 'all'}">${esc(l.all)} <b class="tabular">${rows.length}</b></button></div>
+        <input type="search" data-q value="${esc(S.q)}" placeholder="${esc(l.searchProduct)}" aria-label="${esc(l.searchProduct)}"></div>`;
+    if (S.filter === 'check' && !toCheck.length && !S.keep.size) return `${head}<p class="ctl-ok">✓ ${esc(l.okAll)}</p><p class="ctl-muted">${esc(l.refNote)}</p>`;
+    return `${head}<ul class="ctl-prices">${shown.slice(0, 200).map(({ p, c }) => {
+      const m = p.cost_price != null && p.price > 0 ? ((p.price - p.cost_price) / p.price) * 100 : null;
+      const msg = S.msg[p.id], conf = S.confirm[p.id], dr = S.draft[p.id] || {};
+      return `<li data-id="${esc(p.id)}" class="${c.flags.length ? 'is-flag' : ''}">
+        <div class="ctl-prices__name"><b>${esc(pname(p))}</b><small>${esc(p.unit || '')}${S.depots && S.depots.length > 1 ? ` · ${esc(p.store)}` : ''}${p.sold_30d ? ` · ${esc(fill(l.sold, { n: p.sold_30d }))}` : ''}</small>
+          ${c.flags.map(([k, t]) => `<span class="ctl-flag is-${k}">${esc(t)}</span>`).join('')}${c.info.map((t) => `<span class="ctl-flag is-info">${esc(t)}</span>`).join('')}</div>
+        <dl class="ctl-prices__nums"><div><dt>${esc(l.price)}</dt><dd class="tabular">${money(p.price)}</dd></div>
+          <div><dt>${esc(l.ref)}</dt><dd class="tabular">${c.ref ? money(c.ref[0]) : '—'}${c.gap !== null ? ` <small class="${Math.abs(c.gap) >= 15 ? 'is-down' : ''}">${pct(c.gap)}</small>` : ''}</dd></div>
+          <div><dt>${esc(l.margin)}</dt><dd class="tabular">${m !== null ? `<span class="${m < 5 ? 'is-down' : ''}">${pc(m)}</span>` : `<small class="ctl-muted">${esc(l.noCost)}</small>`}</dd></div></dl>
+        <form class="ctl-prices__edit" data-price-form novalidate>
+          <label><span>${esc(l.newPrice)}</span><input name="price" inputmode="decimal" value="${esc(dr.price ?? dt(p.price))}" required></label>
+          <label><span>${esc(l.cost)}</span><input name="cost" inputmode="decimal" value="${esc(dr.cost ?? (p.cost_price != null ? dt(p.cost_price) : ''))}" placeholder="—"></label>
+          <div class="ctl-prices__btns">${c.ref && c.ref[0] !== p.price ? `<button type="button" class="ctl-link" data-align="${c.ref[0]}">${esc(l.align)}</button>` : ''}
+          <button type="submit" class="ctl-btn"${S.busy[p.id] ? ' disabled' : ''}>${esc(conf ? fill(l.confirm, { d: conf }) : l.save)}</button></div>
+          ${msg ? `<small class="${msg.ok ? 'ctl-okmsg' : 'ctl-errmsg'}" role="status">${esc(msg.t)}</small>` : ''}
+        </form></li>`;
+    }).join('')}</ul><p class="ctl-muted">${esc(l.refNote)}</p>`;
+  }
+  async function savePrice(form) {
+    const li = form.closest('li'), id = li.dataset.id, p = S.prices.find((x) => x.id === id), l = L();
+    const price = toMil(form.price.value), costRaw = form.cost.value.trim(), cost = costRaw ? toMil(costRaw) : null;
+    if (!price || price < 10) { S.msg[id] = { ok: false, t: l.err.price }; return draw(); }
+    if (costRaw && cost === null) { S.msg[id] = { ok: false, t: l.err.cost_price }; return draw(); }
+    const change = ((price - p.price) / p.price) * 100;
+    if (Math.abs(change) >= 30 && !S.confirm[id]) { S.confirm[id] = pct(change); S.msg[id] = null; return draw(); }
+    S.busy[id] = true; S.confirm[id] = null; draw();
+    try {
+      const r = await rpc('admin_set_product_price', { p_id: id, p_price: price, p_cost_price: cost, p_clear_cost: !costRaw && p.cost_price != null });
+      Object.assign(p, { price: r.price, cost_price: r.cost_price }); delete S.draft[id]; S.keep.add(id);
+      S.msg[id] = { ok: true, t: `✓ ${l.saved}` };
+    } catch (x) {
+      S.msg[id] = { ok: false, t: (x.detail && l.err[x.detail]) || fill(l.err.generic, { e: x.message }) };
+    }
+    S.busy[id] = false; draw();
+  }
+
+  // Ventes flash
+  const DUR = [1, 2, 4, 8, 24, 72, 168];
+  const relT = (ms) => { const h = Math.floor(ms / 3600e3), m = Math.max(0, Math.round((ms % 3600e3) / 60e3)); return h >= 48 ? fill(L().days, { n: Math.round(h / 24) }) : h ? `${h} h ${String(m).padStart(2, '0')}` : `${m} min`; };
+  function flashHtml() {
+    const l = L(), F = S.flash;
+    if (!S.depots) return `<p class="ctl-muted">${esc(l.loading)}</p>`;
+    if (!S.depot) return `<p class="ctl-muted">—</p>`;
+    if (!F) return `<p class="ctl-muted">${esc(l.loading)}</p>`;
+    const f = S.form || (S.form = { pct: 20, dur: 4, start: 'now' });
+    const prod = F.products.find((p) => p.id === f.product_id);
+    const fprice = prod ? (f.price != null ? f.price : Math.max(10, Math.round((prod.price * (100 - f.pct)) / 1000) * 10)) : null;
+    const dfmt = new Intl.DateTimeFormat(loc(), { timeZone: 'Africa/Tunis', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    const list = (F.items || []).slice(0, 30).map((x) => {
+      const now = Date.now(), st = x.state || 'live', s = new Date(x.starts_at).getTime(), e = new Date(x.ends_at).getTime();
+      const when = st === 'live' ? fill(l.endsIn, { t: relT(e - now) }) : st === 'upcoming' ? fill(l.startsIn, { t: relT(s - now) }) : fill(l.endedAt, { d: dfmt.format(new Date(x.stopped_at || x.ends_at)) });
+      const sold = x.max_units ? fill(l.soldOf, { s: x.sold || 0, m: x.max_units }) : fill(l.soldN, { s: x.sold || 0 });
+      return `<li class="is-${esc(st)}" data-flash="${esc(x.id)}"><span class="ctl-state">${esc(l.states[st] || st)}</span>
+        <div><b>${esc(pname(x.product || {}))}</b> <span class="tabular">${money(x.price)}</span> <s class="tabular ctl-muted">${money((x.product || {}).price)}</s> <b class="ctl-pct">−${x.percent} %</b>
+        <small>${esc(when)} · ${esc(sold)}${x.per_order_max ? ` · ${esc(fill(l.perOrderMax, { n: x.per_order_max }))}` : ''}</small></div>
+        ${st === 'live' || st === 'upcoming' ? `${!x.notified_at ? `<button type="button" class="ctl-link" data-notify="${esc(x.id)}">${esc(l.notifyNow)}</button>` : ''}<button type="button" class="ctl-btn is-ghost" data-stop="${esc(x.id)}">${esc(l.stop)}</button>` : ''}</li>`;
+    }).join('');
+    return `<form class="ctl-flash" data-flash-form novalidate>
+      <h4>⚡ ${esc(l.newFlash)}</h4>
+      ${S.depots.length > 1 ? `<label><span>${esc(l.depot)}</span><select name="depot">${S.depots.map((d) => `<option value="${esc(d.id)}"${d.id === S.depot.id ? ' selected' : ''}>${esc(d.name)}</option>`).join('')}</select></label>` : ''}
+      <label><span>${esc(l.pickProduct)}</span><input name="product" list="ctl-flash-products" value="${prod ? esc(`${pname(prod)} — ${prod.unit || ''} — ${dt(prod.price)}`) : esc(f.productText || '')}" autocomplete="off" required>
+        <datalist id="ctl-flash-products">${F.products.map((p) => `<option value="${esc(`${pname(p)} — ${p.unit || ''} — ${dt(p.price)}`)}"></option>`).join('')}</datalist></label>
+      <fieldset><legend>${esc(l.discount)}</legend><div class="ctl-chips">${[10, 15, 20, 30, 40, 50].map((v) => `<button type="button" data-pct="${v}" aria-pressed="${f.price == null && f.pct === v}">−${v} %</button>`).join('')}</div>
+        <label class="ctl-inline"><span>${esc(l.flashPrice)}</span><input name="fprice" inputmode="decimal" value="${fprice ? dt(fprice) : ''}" ${prod ? '' : 'disabled'}>${prod ? `<small class="ctl-muted">${esc(fill(l.regular, { p: money(prod.price) }))}</small>` : ''}</label></fieldset>
+      <fieldset><legend>${esc(l.start)}</legend><div class="ctl-chips"><button type="button" data-start="now" aria-pressed="${f.start === 'now'}">${esc(l.startNow)}</button><button type="button" data-start="at" aria-pressed="${f.start === 'at'}">${esc(l.startAt)}</button></div>
+        ${f.start === 'at' ? `<input type="datetime-local" name="startAt" value="${esc(f.startAt || '')}" aria-label="${esc(l.startAt)}">` : ''}</fieldset>
+      <fieldset><legend>${esc(l.duration)}</legend><div class="ctl-chips">${DUR.map((h) => `<button type="button" data-dur="${h}" aria-pressed="${f.dur === h}">${esc(h < 48 ? fill(l.hours, { n: h }) : fill(l.days, { n: h / 24 }))}</button>`).join('')}<button type="button" data-dur="custom" aria-pressed="${f.dur === 'custom'}">${esc(l.custom)}</button></div>
+        ${f.dur === 'custom' ? `<label class="ctl-inline"><span>${esc(l.endAt)}</span><input type="datetime-local" name="endAt" value="${esc(f.endAt || '')}"></label>` : ''}</fieldset>
+      <div class="ctl-row2"><label><span>${esc(l.maxUnits)}</span><input name="max" inputmode="numeric" value="${esc(f.max || '')}"></label><label><span>${esc(l.perOrder)}</span><input name="per" inputmode="numeric" value="${esc(f.per || '')}"></label></div>
+      <label class="ctl-check"><input type="checkbox" name="notify"${f.notify ? ' checked' : ''}> ${esc(l.notify)}</label>
+      ${S.flashMsg ? `<p class="${S.flashMsg.ok ? 'ctl-ok' : 'ctl-err'}" role="status">${esc(S.flashMsg.t)}</p>` : ''}
+      <button type="submit" class="ctl-btn is-main"${S.busy.flash ? ' disabled' : ''}>⚡ ${esc(l.launch)}</button>
+      <p class="ctl-muted">${esc(l.flashNote)}</p></form>
+      ${list ? `<ul class="ctl-flist">${list}</ul>` : `<p class="ctl-muted">${esc(l.noFlash)}</p>`}`;
+  }
+  function readFlashForm(form) {
+    const f = S.form, F = S.flash;
+    const txt = form.product.value; f.productText = txt;
+    const p = F.products.find((x) => `${pname(x)} — ${x.unit || ''} — ${dt(x.price)}` === txt) || F.products.find((x) => fold(pname(x)) === fold(txt));
+    if ((p && p.id) !== f.product_id) { f.product_id = p ? p.id : null; f.price = null; }
+    if (form.fprice && !form.fprice.disabled && document.activeElement === form.fprice) f.price = toMil(form.fprice.value);
+    if (form.startAt) f.startAt = form.startAt.value;
+    if (form.endAt) f.endAt = form.endAt.value;
+    f.max = form.max.value.trim(); f.per = form.per.value.trim(); f.notify = form.notify.checked;
+  }
+  const localToIso = (v) => (v ? `${v}:00+01:00` : null); // Tunisie : UTC+1, sans heure d'été
+  async function launchFlash(form) {
+    const l = L(), f = S.form; readFlashForm(form);
+    const prod = S.flash.products.find((p) => p.id === f.product_id);
+    if (!prod) { S.flashMsg = { ok: false, t: l.ferr.product }; return draw(); }
+    const price = f.price != null ? f.price : Math.max(10, Math.round((prod.price * (100 - f.pct)) / 1000) * 10);
+    if (!price || price >= prod.price) { S.flashMsg = { ok: false, t: l.ferr.price }; return draw(); }
+    const start = f.start === 'at' && f.startAt ? new Date(localToIso(f.startAt)) : new Date();
+    const end = f.dur === 'custom' ? (f.endAt ? new Date(localToIso(f.endAt)) : null) : new Date(start.getTime() + f.dur * 3600e3);
+    if (!end || end <= start || end - start > 15 * 864e5) { S.flashMsg = { ok: false, t: l.ferr.end }; return draw(); }
+    const data = { product_id: prod.id, price, ends_at: end.toISOString(), ...(f.start === 'at' ? { starts_at: start.toISOString() } : {}),
+      ...(f.max ? { max_units: Number(f.max) } : {}), ...(f.per ? { per_order_max: Number(f.per) } : {}) };
+    S.busy.flash = true; S.flashMsg = null; draw();
+    try {
+      const r = await rpc('merchant_save_flash_sale', { p_store_id: depotId(), p_id: null, p_data: data });
+      let t = l.launched;
+      if (f.notify && r && r.id) { try { const n = await rpc('merchant_notify_flash_sale', { p_store_id: depotId(), p_id: r.id }); t += ' ' + fill(l.notified, { n: n.notified || 0 }); } catch (x) { t += ' ' + (l.ferr[x.message] || x.message); } }
+      S.flashMsg = { ok: true, t }; S.form = { pct: 20, dur: 4, start: 'now' };
+      await loadFlash(true);
+    } catch (x) { S.flashMsg = { ok: false, t: l.ferr[x.message] || fill(l.err.generic, { e: x.message }) }; }
+    S.busy.flash = false; draw();
+  }
+  async function loadFlash(force) {
+    await loadDepots();
+    if (!S.depot) return draw();
+    if (S.flash && !force) return;
+    try { S.flash = await rpc('merchant_flash_sales', { p_store_id: depotId() }); } catch (x) { S.flash = { items: [], products: [] }; S.flashMsg = { ok: false, t: fill(L().err.generic, { e: x.message }) }; }
+    draw();
+  }
+
+  // Commandes du jour
+  function ordersHtml() {
+    const l = L();
+    if (!S.orders) return `<p class="ctl-muted">${esc(l.loading)}</p>`;
+    const today = tunisDay(new Date()), list = S.orders.filter((o) => tunisDay(new Date(o.placed_at)) === today);
+    const tfmt = new Intl.DateTimeFormat(loc(), { timeZone: 'Africa/Tunis', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    return `${list.length ? `<table class="ctl-orders"><thead><tr><th>${esc(l.code)}</th><th>${esc(l.client)}</th><th>${esc(l.time)}</th><th>${esc(l.total)}</th><th></th></tr></thead><tbody>
+      ${list.map((o) => `<tr><td class="tabular"><a href="#/admin/orders/${esc(o.code)}">${esc(o.code)}</a></td><td>${esc(o.client || o.store || '')}</td><td class="tabular">${tfmt.format(new Date(o.placed_at))}</td><td class="tabular">${money(o.total)}</td><td><span class="ctl-pill is-${esc(o.status)}">${esc(l.status[o.status] || o.status)}</span></td></tr>`).join('')}
+      </tbody></table>` : `<p class="ctl-muted">${esc(l.noOrders)}</p>`}<p><a class="ctl-link" href="#/admin/orders">${esc(l.manage)}</a></p>`;
+  }
+
+  function sectionHtml() {
+    const l = L();
+    const tab = (k) => `<button type="button" role="tab" id="ctl-tab-${k}" aria-controls="ctl-panel" aria-selected="${S.tab === k}" data-tab="${k}">${esc(l.tabs[k])}</button>`;
+    const body = S.tab === 'prices' ? pricesHtml() : S.tab === 'flash' ? flashHtml() : ordersHtml();
+    return `<h2>🧭 ${esc(l.title)}</h2>
+      <section aria-labelledby="ctl-today"><h3 id="ctl-today">${esc(l.today)}</h3>${todayHtml()}</section>
+      <section><div class="ctl-tabs" role="tablist">${tab('prices')}${tab('flash')}${tab('orders')}</div>
+      <div id="ctl-panel" role="tabpanel" aria-labelledby="ctl-tab-${S.tab}">${body}</div></section>`;
+  }
+  function draw() {
+    if (!root) return;
+    const a = document.activeElement, keep = a && root.contains(a) && a.name ? { name: a.name, form: a.form && (a.form.dataset.priceForm !== undefined ? a.closest('li').dataset.id : 'flash'), s: a.selectionStart } : a && a.matches && a.matches('[data-q]') ? { q: true, s: a.selectionStart } : null;
+    root.innerHTML = sectionHtml(); root.dataset.lang = lang();
+    if (keep) {
+      const el = keep.q ? root.querySelector('[data-q]') : keep.form === 'flash' ? root.querySelector(`[data-flash-form] [name="${keep.name}"]`) : root.querySelector(`li[data-id="${keep.form}"] [name="${keep.name}"]`);
+      if (el) { el.focus(); try { if (keep.s != null) el.setSelectionRange(keep.s, keep.s); } catch {} }
+    }
+  }
+  async function loadTab() {
+    if (S.tab === 'prices' && !S.prices) { try { S.prices = await rpc('admin_price_check'); } catch (x) { S.prices = []; } draw(); }
+    if (S.tab === 'flash') loadFlash(false);
+    if (S.tab === 'orders' && !S.orders) { try { const o = await rpc('admin_orders', { p_limit: 100 }); S.orders = Array.isArray(o) ? o : (o && o.items) || []; } catch { S.orders = []; } draw(); }
+  }
+  async function loadDash() {
+    const [d1, d14] = await Promise.all([rpc('admin_dashboard', { p_days: 1 }).catch(() => null), rpc('admin_dashboard', { p_days: 14 }).catch(() => null)]);
+    S.dash1 = d1 || { current: {}, previous: {}, live: {} }; S.dash14 = d14; draw();
+  }
+
+  function onClick(e) {
+    const b = e.target.closest('button'); if (!b || !root.contains(b)) return;
+    const f = S.form;
+    if (b.dataset.tab) { S.tab = b.dataset.tab; draw(); loadTab(); return; }
+    if (b.dataset.filter) { S.filter = b.dataset.filter; S.keep.clear(); draw(); return; }
+    if (b.dataset.align) { const form = b.closest('form'), id = form.closest('li').dataset.id; form.price.value = dt(Number(b.dataset.align)); S.draft[id] = { price: form.price.value, cost: form.cost.value }; S.confirm[id] = null; form.price.focus(); return; }
+    if (b.dataset.pct) { readFlashForm(b.closest('form')); f.pct = Number(b.dataset.pct); f.price = null; draw(); return; }
+    if (b.dataset.start) { readFlashForm(b.closest('form')); f.start = b.dataset.start; draw(); return; }
+    if (b.dataset.dur) { readFlashForm(b.closest('form')); f.dur = b.dataset.dur === 'custom' ? 'custom' : Number(b.dataset.dur); draw(); return; }
+    if (b.dataset.stop) { (async () => { try { await rpc('merchant_stop_flash_sale', { p_store_id: depotId(), p_id: b.dataset.stop }); S.flashMsg = { ok: true, t: L().stopped }; } catch (x) { S.flashMsg = { ok: false, t: fill(L().err.generic, { e: x.message }) }; } await loadFlash(true); })(); return; }
+    if (b.dataset.notify) { (async () => { try { const n = await rpc('merchant_notify_flash_sale', { p_store_id: depotId(), p_id: b.dataset.notify }); S.flashMsg = { ok: true, t: fill(L().notified, { n: n.notified || 0 }) }; } catch (x) { S.flashMsg = { ok: false, t: L().ferr[x.message] || fill(L().err.generic, { e: x.message }) }; } await loadFlash(true); })(); }
+  }
+  function onInput(e) {
+    const t = e.target;
+    if (t.matches('[data-q]')) { S.q = t.value; draw(); return; }
+    if (t.closest('[data-flash-form]')) {
+      const form = t.closest('form');
+      if (t.name === 'depot') { S.depot = S.depots.find((d) => d.id === t.value) || S.depot; S.flash = null; S.form = null; loadFlash(true); return; }
+      if (t.name === 'product' && e.type === 'change') { readFlashForm(form); draw(); return; }
+      if (t.name === 'fprice') { S.form.price = toMil(t.value); return; }
+      if (t.name !== 'product') readFlashForm(form);
+    }
+    if (t.closest('[data-price-form]')) { const id = t.closest('li').dataset.id; S.draft[id] = { price: t.form.price.value, cost: t.form.cost.value }; if (S.confirm[id]) { S.confirm[id] = null; const btn = t.form.querySelector('[type=submit]'); btn.textContent = L().save; } }
+  }
+  function onSubmit(e) {
+    e.preventDefault();
+    if (e.target.matches('[data-price-form]')) savePrice(e.target);
+    if (e.target.matches('[data-flash-form]')) launchFlash(e.target);
+  }
+
+  function mount() {
+    const hash = location.hash || '';
+    const content = document.querySelector('.admin__content');
+    const onAdmin = /^#\/admin(\/|\?|$)/.test(hash);
+    const onDash = /^#\/admin\/?(\?.*)?$/.test(hash);
+    let el = document.getElementById('amine-ctl');
+    if (!onAdmin || !content || !session()) { document.getElementById('amine-ctl-go')?.remove(); if (el) { el.remove(); root = null; } return; }
+    const go = mountGo(content);
+    if (!onDash) { if (el) { el.remove(); root = null; } return; }
+    const want = (hash.match(/[?&]ctl=(prix|flash|commandes)/) || [])[1];
+    if (!el) {
+      el = document.createElement('section'); el.id = 'amine-ctl'; el.className = 'ctl';
+      el.addEventListener('click', onClick); el.addEventListener('input', onInput); el.addEventListener('change', onInput); el.addEventListener('submit', onSubmit);
+      root = el; if (want) S.tab = { prix: 'prices', flash: 'flash', commandes: 'orders' }[want];
+      draw(); loadDash(); loadDepots().then(() => { if (S.tab === 'flash') loadFlash(false); }); loadTab();
+      el.dataset.want = want || '';
+      if (want) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 300);
+    } else if (want && el.dataset.want !== want) {
+      el.dataset.want = want; S.tab = { prix: 'prices', flash: 'flash', commandes: 'orders' }[want]; draw(); loadTab(); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    if (go.nextElementSibling !== el) go.after(el);
+    if (el.dataset.lang !== lang()) draw();
+  }
+
+  let tm = 0;
+  const schedule = () => { clearTimeout(tm); tm = setTimeout(mount, 120); };
+  new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['lang'] });
+  addEventListener('hashchange', schedule);
   schedule();
 })();
 </script><script id="amine-dhaki-admin-js">// « أمين الذكي » côté administration (tableau de bord #/admin) :
@@ -980,7 +1701,10 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       el.addEventListener('click', onClick); el.addEventListener('input', onInput); el.addEventListener('change', onInput); el.addEventListener('submit', onSubmit);
       root = el; render(); loadAll();
     }
-    if (el.parentElement !== content || content.firstElementChild !== el) content.prepend(el);
+    // Après le « Contrôle interne » (et la barre « Aller à… ») s'ils sont là, sinon en tête.
+    const anchor = document.getElementById('amine-ctl') || document.getElementById('amine-ctl-go');
+    if (anchor && anchor.parentElement === content) { if (anchor.nextElementSibling !== el) anchor.after(el); }
+    else if (el.parentElement !== content || content.firstElementChild !== el) content.prepend(el);
     if (el.dataset.lang && el.dataset.lang !== lang()) { el.dataset.built = ''; render(); }
   }
 
