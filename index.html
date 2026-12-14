@@ -11,7 +11,7 @@ données © contributeurs OpenStreetMap (ODbL).
 Lecture des photos : Tesseract.js 7.0.0 (Apache-2.0), données de langue tessdata (Apache-2.0).
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-S4ZLXSIanZ5CuZVRJ3B4XrROdgPXn7M1AP7p+YnnGAA=' 'sha256-J1doRvKGAQN9WZp77EouKbod+RddeJnd02rH6MdoQBY=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-S4ZLXSIanZ5CuZVRJ3B4XrROdgPXn7M1AP7p+YnnGAA=' 'sha256-A30x9oWsAqH5X/yTU/wQCiSp3HoPxEOJSz6F16Cil+k=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://api.met.no https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0a203d">
 <meta name="description" content="AMINE · أمين — produits frais, épicerie et boissons livrés aux restaurants, cafés et hôtels de Tunis depuis les dépôts AMINE. Tout près de vous.">
@@ -127,86 +127,87 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
 .dhaki__track{display:flex;align-items:center;gap:10px;margin-top:14px;padding:10px 12px;border-radius:14px;background:#0a203d;color:#fff;text-decoration:none;font-size:.9rem}
 .dhaki__track b{margin-inline-start:auto;color:#f2c94c;white-space:nowrap}
 .dhaki__cta{margin-top:14px;text-decoration:none;display:flex;justify-content:center}
-.dhaki__src{margin:10px 0 0;font-size:.72rem;color:#5b6b7d;text-align:center}
+.dhaki__src{margin:10px 0 0;font-size:.72rem;color:#5b6b7d;text-align:center}.dhaki__src a{color:inherit}
 @media (prefers-color-scheme:dark){.dhaki{background:linear-gradient(160deg,#10243a 0%,#0e1c2b 100%);border-color:#21405f;color:#e8f0f8}
 .dhaki__head h2,.dhaki__h,.dhaki__tile b{color:#e8f0f8}.dhaki__head p{color:#8cc0f2}
 .dhaki__head small,.dhaki__tile small,.dhaki__bar small,.dhaki__src{color:#a9b8c8}
 .dhaki__tile,.dhaki__tips li,.dhaki__chart{background:#132a42;border-color:#21405f}.dhaki__go{background:#1d3f62;color:#cfe4fa}}
 </style><script id="amine-dhaki-js">// « أمين الذكي » : carte de conseils du jour sur l'accueil d'un restaurant connecté.
-// Données réelles seulement : météo de Tunis (Open-Meteo) et commandes passées du restaurant (list_my_orders).
+// Données réelles seulement : météo à l'adresse de livraison du restaurant (MET Norway, CC BY 4.0)
+// et commandes passées du restaurant (list_my_orders).
 (() => {
   const ROBOT = 'data:image/webp;base64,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';
   const CFG = JSON.parse(document.getElementById('amine-config').textContent);
-  const LAT = 36.8008, LON = 10.1800; // Tunis Centre
-  // Météo désactivée : l'API gratuite d'Open-Meteo est réservée à un usage non commercial.
-  // Passer à true une fois un abonnement commercial pris (adresse customer-api.open-meteo.com et clé).
-  const WEATHER = false;
+  const TUNIS = { lat: 36.8008, lng: 10.18, label: null }; // si aucune adresse n'est enregistrée
   const ACTIVE = ['pending', 'accepted', 'preparing', 'ready', 'picked_up', 'assigned', 'out_for_delivery'];
   const DONE = ['cancelled', 'rejected'];
 
   const T = {
     fr: {
-      sub: 'Vos conseils du jour', weather: 'Météo à Tunis', now: 'maintenant', tomorrow: 'Demain', rain: 'pluie',
-      usual: 'Vous commandez surtout', at: 'vers', ordersByDay: 'Vos commandes par jour (90 derniers jours)',
+      sub: 'Vos conseils du jour', now: 'maintenant', tomorrow: 'Demain', rainMm: 'pluie {m} mm', noRain: 'pas de pluie',
+      at: 'à {p}', tunis: 'Tunis',
+      usual: 'Vous commandez surtout', ordersByDay: 'Vos commandes par jour (90 derniers jours)',
       tips: 'Conseils', order: 'Commander', track: 'Suivre ma commande', inProgress: 'Commande {c} en cours',
-      restock: 'Tous les ~{n} jours · dernière commande il y a {d} jours',
-      add: 'Commander',
+      restock: 'Tous les ~{n} jours · dernière commande il y a {d} jours', add: 'Commander',
       hot: 'Chaleur aujourd’hui ({t}°) : prévoyez des boissons fraîches et de l’eau.',
       cold: 'Temps frais ({t}°) : pensez à la chorba et aux plats chauds.',
-      rainTomorrow: 'Pluie probable demain ({p} %) : pensez à passer votre commande aujourd’hui.',
+      rainTomorrow: 'Pluie prévue demain (≈ {m} mm) : pensez à passer votre commande aujourd’hui.',
       weekend: 'Le week-end approche : vérifiez votre stock de volaille, d’huile et de boissons.',
       firstTip: 'Passez vos premières commandes : AMINE vous proposera ici des rappels calculés sur vos habitudes.',
-      source: 'Calculé à partir de vos commandes et de la météo de Tunis (Open-Meteo).',
+      srcOrders: 'Calculé à partir de vos commandes.', srcWeather: 'Météo à votre adresse : données MET Norway',
       days: ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'],
       daysLong: ['le dimanche', 'le lundi', 'le mardi', 'le mercredi', 'le jeudi', 'le vendredi', 'le samedi'],
-      wx: { clear: 'Ensoleillé', partly: 'Peu nuageux', cloudy: 'Nuageux', fog: 'Brouillard', drizzle: 'Bruine', rain: 'Pluie', snow: 'Neige', storm: 'Orage' },
+      wx: { clear: 'Ensoleillé', partly: 'Peu nuageux', cloudy: 'Nuageux', fog: 'Brouillard', rain: 'Pluie', showers: 'Averses', snow: 'Neige', storm: 'Orage' },
     },
     ar: {
-      sub: 'نصائحك اليوم', weather: 'الطقس في تونس', now: 'توا', tomorrow: 'غدوة', rain: 'مطر',
-      usual: 'تطلب أكثر شي', at: 'حوالي', ordersByDay: 'طلباتك حسب النهار (آخر 90 يوم)',
+      sub: 'نصائحك اليوم', now: 'توا', tomorrow: 'غدوة', rainMm: 'مطر {m} مم', noRain: 'ما فماش مطر',
+      at: 'في {p}', tunis: 'تونس',
+      usual: 'تطلب أكثر شي', ordersByDay: 'طلباتك حسب النهار (آخر 90 يوم)',
       tips: 'نصائح', order: 'اطلب', track: 'تبّع طلبيتي', inProgress: 'الطلبية {c} في الطريق',
-      restock: 'تقريب كل {n} أيام · آخر مرة من {d} أيام',
-      add: 'اطلب',
+      restock: 'تقريب كل {n} أيام · آخر مرة من {d} أيام', add: 'اطلب',
       hot: 'سخانة اليوم ({t}°): حضّر مشروبات باردة و ماء.',
       cold: 'برد اليوم ({t}°): فكّر في الشربة و الماكلة السخونة.',
-      rainTomorrow: 'مطر متوقع غدوة ({p}٪): خير تعدّي طلبيتك اليوم.',
+      rainTomorrow: 'مطر متوقع غدوة (≈ {m} مم): خير تعدّي طلبيتك اليوم.',
       weekend: 'الويكاند قريب: ثبّت في الستوك متاع الدجاج، الزيت و المشروبات.',
       firstTip: 'اطلب أول طلبياتك: أمين باش يعطيك هنا تذكيرات محسوبة على عاداتك.',
-      source: 'محسوب من طلبياتك و من طقس تونس (Open-Meteo).',
+      srcOrders: 'محسوب من طلبياتك.', srcWeather: 'الطقس في عنوانك: معطيات MET Norway',
       days: ['أحد', 'اثنين', 'ثلاثاء', 'إربعاء', 'خميس', 'جمعة', 'سبت'],
       daysLong: ['نهار الأحد', 'نهار الاثنين', 'نهار الثلاثاء', 'نهار الإربعاء', 'نهار الخميس', 'نهار الجمعة', 'نهار السبت'],
-      wx: { clear: 'مشمس', partly: 'شوية سحاب', cloudy: 'مغيّم', fog: 'ضباب', drizzle: 'رذاذ', rain: 'مطر', snow: 'ثلج', storm: 'عاصفة' },
+      wx: { clear: 'مشمس', partly: 'شوية سحاب', cloudy: 'مغيّم', fog: 'ضباب', rain: 'مطر', showers: 'رشّات مطر', snow: 'ثلج', storm: 'عاصفة' },
     },
     en: {
-      sub: 'Your tips for today', weather: 'Weather in Tunis', now: 'now', tomorrow: 'Tomorrow', rain: 'rain',
-      usual: 'You usually order', at: 'around', ordersByDay: 'Your orders by day (last 90 days)',
+      sub: 'Your tips for today', now: 'now', tomorrow: 'Tomorrow', rainMm: 'rain {m} mm', noRain: 'no rain',
+      at: 'in {p}', tunis: 'Tunis',
+      usual: 'You usually order', ordersByDay: 'Your orders by day (last 90 days)',
       tips: 'Tips', order: 'Order', track: 'Track my order', inProgress: 'Order {c} in progress',
-      restock: 'About every {n} days · last order {d} days ago',
-      add: 'Order',
+      restock: 'About every {n} days · last order {d} days ago', add: 'Order',
       hot: 'Hot today ({t}°): stock up on cold drinks and water.',
       cold: 'Cold today ({t}°): think chorba and hot dishes.',
-      rainTomorrow: 'Rain likely tomorrow ({p}%): consider ordering today.',
+      rainTomorrow: 'Rain expected tomorrow (≈ {m} mm): consider ordering today.',
       weekend: 'The weekend is coming: check your stock of poultry, oil and drinks.',
       firstTip: 'Place your first orders: AMINE will show reminders here based on your habits.',
-      source: 'Based on your orders and the Tunis weather (Open-Meteo).',
+      srcOrders: 'Based on your orders.', srcWeather: 'Weather at your address: data from MET Norway',
       days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
       daysLong: ['on Sundays', 'on Mondays', 'on Tuesdays', 'on Wednesdays', 'on Thursdays', 'on Fridays', 'on Saturdays'],
-      wx: { clear: 'Sunny', partly: 'Partly cloudy', cloudy: 'Cloudy', fog: 'Fog', drizzle: 'Drizzle', rain: 'Rain', snow: 'Snow', storm: 'Storm' },
+      wx: { clear: 'Sunny', partly: 'Partly cloudy', cloudy: 'Cloudy', fog: 'Fog', rain: 'Rain', showers: 'Showers', snow: 'Snow', storm: 'Storm' },
     },
   };
   const fill = (s, v) => s.replace(/\{(\w)\}/g, (_, k) => v[k] ?? '');
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const lang = () => { const l = (document.documentElement.lang || 'fr').slice(0, 2); return T[l] ? l : 'fr'; };
+  const num = (x) => (Math.round(x * 10) / 10).toString();
 
-  function wxKind(code) {
-    if (code === 0) return ['clear', '☀️'];
-    if (code <= 2) return ['partly', '⛅'];
-    if (code === 3) return ['cloudy', '☁️'];
-    if (code === 45 || code === 48) return ['fog', '🌫️'];
-    if (code >= 51 && code <= 57) return ['drizzle', '🌦️'];
-    if ((code >= 61 && code <= 67) || (code >= 80 && code <= 82)) return ['rain', '🌧️'];
-    if ((code >= 71 && code <= 77) || code === 85 || code === 86) return ['snow', '❄️'];
-    if (code >= 95) return ['storm', '⛈️'];
+  // Codes météo MET Norway (« clearsky_day », « lightrainshowers_night »…) → type et icône.
+  function wxKind(sym) {
+    const s = String(sym || '');
+    if (s.includes('thunder')) return ['storm', '⛈️'];
+    if (s.includes('snow') || s.includes('sleet')) return ['snow', '❄️'];
+    if (s.includes('showers')) return ['showers', '🌦️'];
+    if (s.includes('rain')) return ['rain', '🌧️'];
+    if (s.startsWith('fog')) return ['fog', '🌫️'];
+    if (s.startsWith('cloudy')) return ['cloudy', '☁️'];
+    if (s.startsWith('partlycloudy') || s.startsWith('fair')) return ['partly', '⛅'];
+    if (s.startsWith('clearsky')) return ['clear', '☀️'];
     return ['cloudy', '☁️'];
   }
 
@@ -220,20 +221,54 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
     finally { clearTimeout(id); }
   }
 
-  async function weather() {
-    const key = 'amine.dhaki.wx';
-    try { const c = JSON.parse(sessionStorage.getItem(key) || 'null'); if (c && Date.now() - c.at < 30 * 60e3) return c.v; } catch {}
-    const v = await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Africa%2FTunis&forecast_days=2`);
-    try { sessionStorage.setItem(key, JSON.stringify({ at: Date.now(), v })); } catch {}
-    return v;
+  const rpc = (s, name, body) => getJSON(`${CFG.supabaseUrl}/rest/v1/rpc/${name}`, {
+    method: 'POST',
+    headers: { apikey: CFG.supabaseKey, Authorization: `Bearer ${s.access_token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body || {}),
+  });
+
+  // Adresse de livraison choisie : celle de la zone sélectionnée dans l'en-tête, sinon la plus récente.
+  async function place(s) {
+    try {
+      const list = await rpc(s, 'list_my_addresses');
+      let zone = null; try { zone = JSON.parse(localStorage.getItem('amine.zone') || 'null'); } catch {}
+      const geo = (list || []).filter((a) => a.lat != null && a.lng != null);
+      const a = geo.find((x) => zone && x.zone_id === zone) || geo[0];
+      if (a) return { lat: Number(a.lat), lng: Number(a.lng), label: a.label || a.line || null };
+    } catch {}
+    return TUNIS;
   }
 
-  async function orders(s) {
-    return getJSON(`${CFG.supabaseUrl}/rest/v1/rpc/list_my_orders`, {
-      method: 'POST',
-      headers: { apikey: CFG.supabaseKey, Authorization: `Bearer ${s.access_token}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ p_limit: 100, p_offset: 0 }),
-    });
+  const tunisDay = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Tunis' }).format(d);
+  const tunisHour = (d) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Tunis', hour: '2-digit', hour12: false }).format(d)) % 24;
+
+  // Prévisions MET Norway, gardées 30 min par position (≈ 1 km : coordonnées arrondies à 2 décimales).
+  async function weather(p) {
+    const lat = p.lat.toFixed(2), lon = p.lng.toFixed(2), key = `amine.dhaki.met.${lat},${lon}`;
+    let raw = null;
+    try { const c = JSON.parse(localStorage.getItem(key) || 'null'); if (c && Date.now() - c.at < 30 * 60e3) raw = c.v; } catch {}
+    if (!raw) {
+      raw = await getJSON(`https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat}&lon=${lon}`);
+      try { localStorage.setItem(key, JSON.stringify({ at: Date.now(), v: raw })); } catch {}
+    }
+    const ts = (raw && raw.properties && raw.properties.timeseries) || [];
+    if (!ts.length) return null;
+    const now = new Date(), today = tunisDay(now), tomorrow = tunisDay(new Date(now.getTime() + 864e5));
+    const upcoming = ts.filter((x) => Date.parse(x.time) >= now.getTime() - 3600e3);
+    const first = upcoming[0] || ts[0], d0 = first.data;
+    const temps = upcoming.filter((x) => tunisDay(new Date(x.time)) === today).map((x) => x.data.instant.details.air_temperature);
+    const tom = ts.filter((x) => tunisDay(new Date(x.time)) === tomorrow);
+    if (!tom.length) return null;
+    let rain = 0;
+    for (const x of tom) { const h = x.data.next_1_hours; if (h && h.details) rain += h.details.precipitation_amount || 0; }
+    const noon = tom.find((x) => tunisHour(new Date(x.time)) >= 12) || tom[0];
+    const symT = ((noon.data.next_12_hours || noon.data.next_6_hours || noon.data.next_1_hours || {}).summary || {}).symbol_code;
+    const tomTemps = tom.map((x) => x.data.instant.details.air_temperature);
+    return {
+      now: { t: d0.instant.details.air_temperature, sym: ((d0.next_1_hours || d0.next_6_hours || {}).summary || {}).symbol_code },
+      today: { min: Math.min(...(temps.length ? temps : [d0.instant.details.air_temperature])), max: Math.max(...(temps.length ? temps : [d0.instant.details.air_temperature])) },
+      tomorrow: { sym: symT, rain, min: Math.min(...tomTemps), max: Math.max(...tomTemps) },
+    };
   }
 
   const tunisParts = (d) => {
@@ -277,11 +312,10 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
     const out = [];
     for (const r of a.restock.slice(0, 2)) out.push({ icon: '🔁', title: r.name, text: fill(L.restock, { n: r.every, d: r.since }), q: r.name });
     if (wx) {
-      const tmax = Math.round(wx.daily.temperature_2m_max[0]);
-      const rainT = wx.daily.precipitation_probability_max[1];
+      const tmax = Math.round(wx.today.max);
       if (tmax >= 28) out.push({ icon: '🥤', text: fill(L.hot, { t: tmax }), q: 'boisson' });
       else if (tmax <= 14) out.push({ icon: '🍲', text: fill(L.cold, { t: tmax }), q: 'chorba' });
-      if (rainT >= 60) out.push({ icon: '☔', text: fill(L.rainTomorrow, { p: rainT }) });
+      if (wx.tomorrow.rain >= 2) out.push({ icon: '☔', text: fill(L.rainTomorrow, { m: num(wx.tomorrow.rain) }) });
     }
     const wd = tunisParts(new Date()).wd;
     if (wd === 4 || wd === 5) out.push({ icon: '📅', text: L.weekend, q: 'poulet' });
@@ -289,14 +323,15 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
     return out.slice(0, 3);
   }
 
-  function html(L, l, wx, a) {
+  function html(L, l, wx, where, a) {
     const date = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'Africa/Tunis', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
     let w = '';
     if (wx) {
-      const [k, ico] = wxKind(wx.current.weather_code), [k2, ico2] = wxKind(wx.daily.weather_code[1]);
+      const [k, ico] = wxKind(wx.now.sym), [k2, ico2] = wxKind(wx.tomorrow.sym);
+      const r = wx.tomorrow.rain >= 0.5 ? fill(L.rainMm, { m: num(wx.tomorrow.rain) }) : L.noRain;
       w = `<div class="dhaki__tiles">
-        <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico}</span><b class="tabular">${Math.round(wx.current.temperature_2m)}°</b><small>${esc(L.wx[k])} · ${esc(L.now)}</small><small class="tabular">${Math.round(wx.daily.temperature_2m_min[0])}° / ${Math.round(wx.daily.temperature_2m_max[0])}°</small></div>
-        <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico2}</span><b>${esc(L.tomorrow)}</b><small>${esc(L.wx[k2])}</small><small class="tabular">${esc(L.rain)} ${wx.daily.precipitation_probability_max[1] ?? 0} %</small></div>
+        <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico}</span><b class="tabular">${Math.round(wx.now.t)}°</b><small>${esc(L.wx[k])} · ${esc(L.now)}</small><small class="tabular">${Math.round(wx.today.min)}° / ${Math.round(wx.today.max)}°</small></div>
+        <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico2}</span><b>${esc(L.tomorrow)}</b><small>${esc(L.wx[k2])} · <span class="tabular">${Math.round(wx.tomorrow.min)}° / ${Math.round(wx.tomorrow.max)}°</span></small><small>${esc(r)}</small></div>
         ${a.usual ? `<div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">🕙</span><b class="tabular">${String(a.usual.h).padStart(2, '0')}:00</b><small>${esc(L.usual)}</small><small>${esc(L.daysLong[a.usual.wd])}</small></div>` : ''}
       </div>`;
     }
@@ -308,10 +343,14 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
       chart = `<h3 class="dhaki__h">${esc(L.ordersByDay)}</h3><div class="dhaki__chart" role="img" aria-label="${esc(L.ordersByDay)}">${order.map((d) => `<div class="dhaki__bar"><span style="height:${Math.round((a.byDay[d] / max) * 100)}%" class="${a.byDay[d] === max ? 'is-top' : ''}"></span><small class="tabular">${a.byDay[d] || ''}</small><small>${esc(L.days[d])}</small></div>`).join('')}</div>`;
     }
     const track = a.active ? `<a class="dhaki__track" href="#/orders/${encodeURIComponent(a.active.code)}"><span aria-hidden="true">🚚</span><span>${esc(fill(L.inProgress, { c: a.active.code }))}</span><b>${esc(L.track)} →</b></a>` : '';
-    return `<header class="dhaki__head"><img src="${ROBOT}" alt="" width="56" height="56"><div><h2>أمين الذكي</h2><p>${esc(L.sub)}</p><small>${esc(date)}</small></div></header>
+    const place = where.label ? where.label : L.tunis;
+    const src = wx
+      ? `${esc(L.srcOrders)} ${esc(L.srcWeather)} (<a href="https://api.met.no/" target="_blank" rel="noopener">api.met.no</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).`
+      : esc(L.srcOrders);
+    return `<header class="dhaki__head"><img src="${ROBOT}" alt="" width="56" height="56"><div><h2>أمين الذكي</h2><p>${esc(L.sub)}</p><small>${esc(date)}${wx ? ` · ${esc(fill(L.at, { p: place }))}` : ''}</small></div></header>
       ${track}${w}${list}${chart}
       <a class="btn btn--gold btn--block dhaki__cta" href="#/catalog">${esc(L.order)} →</a>
-      <p class="dhaki__src">${esc(L.source)}</p>`;
+      <p class="dhaki__src">${src}</p>`;
   }
 
   let busy = false, lastKey = '';
@@ -323,18 +362,20 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
     const s = session();
     if (!home || !hero || !s) { if (existing && !home) existing.remove(); return; }
     const l = lang();
-    if (existing && existing.previousElementSibling === hero && existing.dataset.lang === l) return;
+    let zone = null; try { zone = localStorage.getItem('amine.zone'); } catch {}
+    if (existing && existing.previousElementSibling === hero && existing.dataset.lang === l && existing.dataset.zone === String(zone)) return;
     if (busy) return;
     busy = true;
     try {
-      const [wx, list] = await Promise.all([(WEATHER ? weather().catch(() => null) : null), orders(s).catch(() => [])]);
+      const [where, list] = await Promise.all([place(s), rpc(s, 'list_my_orders', { p_limit: 100, p_offset: 0 }).catch(() => [])]);
+      const wx = await weather(where).catch(() => null);
       const hero2 = document.querySelector('.app--client .hero-card');
       if (!hero2) return;
-      const key = l + JSON.stringify([wx && wx.current, (list || []).length]);
+      const key = l + JSON.stringify([wx && wx.now, where.label, (list || []).length]);
       let el = document.getElementById('amine-dhaki');
       if (!el) { el = document.createElement('section'); el.id = 'amine-dhaki'; el.className = 'dhaki'; el.setAttribute('aria-label', 'أمين الذكي'); }
-      if (key !== lastKey || !el.innerHTML) { el.innerHTML = html(T[l], l, wx, analyse(list)); lastKey = key; }
-      el.dataset.lang = l; el.dir = l === 'ar' ? 'rtl' : 'ltr';
+      if (key !== lastKey || !el.innerHTML) { el.innerHTML = html(T[l], l, wx, where, analyse(list)); lastKey = key; }
+      el.dataset.lang = l; el.dataset.zone = String(zone); el.dir = l === 'ar' ? 'rtl' : 'ltr';
       if (el.previousElementSibling !== hero2) hero2.after(el);
     } catch (e) { /* la carte est facultative : l'accueil reste utilisable */ }
     finally { busy = false; }
@@ -344,6 +385,7 @@ ${Ko(t.locale,"waNotify.admin.signature")}`].filter((s,i,l)=>s!==""||i>0&&l[i-1]
   const schedule = () => { clearTimeout(t); t = setTimeout(mount, 120); };
   new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['lang'] });
   addEventListener('hashchange', schedule);
+  addEventListener('storage', schedule);
   schedule();
 })();
 </script></body>
