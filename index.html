@@ -11,7 +11,7 @@ données © contributeurs OpenStreetMap (ODbL).
 Lecture des photos : Tesseract.js 7.0.0 (Apache-2.0), données de langue tessdata (Apache-2.0).
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-zad4c+lWiqhi5AFWztOPfqEM1F1LRlh+5mkd2aLsfVk=' 'sha256-SVdNBZBg0o0xMoaIbZIT9PaONn27N6WKo3RiWj5I3Bw=' 'sha256-dFKpXL5AuUAUf3xfkoTZ4GiAJXfoQeKQFKKWMSMIpgg=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://api.met.no https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-MkoqWRv/OIFTukKeULAQ4NbneiKPHxsj2XG+74M022w=' 'sha256-zad4c+lWiqhi5AFWztOPfqEM1F1LRlh+5mkd2aLsfVk=' 'sha256-gClgOXqJmOBDxFFLs549zTsspoO0v/CTHi0vBnCAKo8=' 'sha256-dFKpXL5AuUAUf3xfkoTZ4GiAJXfoQeKQFKKWMSMIpgg=' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ 'self' 'wasm-unsafe-eval'; style-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/; img-src 'self' data: blob: https:; media-src 'self'; font-src data:; connect-src 'self' https://api.met.no https://*.supabase.co wss://*.supabase.co https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://cdn.jsdelivr.net/npm/maplibre-gl@6.11.2/dist/ https://world.openfoodfacts.org https://tn.openfoodfacts.org https://images.openfoodfacts.org https://static.openfoodfacts.org https://commons.wikimedia.org https://upload.wikimedia.org https://overpass-api.de; worker-src blob: 'self'; child-src blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0a203d">
 <meta name="description" content="AMINE · أمين — produits frais, épicerie et boissons livrés aux restaurants, cafés et hôtels de Tunis depuis les dépôts AMINE. Tout près de vous.">
@@ -159,6 +159,36 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
 .dhaki__empty{margin:0;padding:10px 12px;border-radius:14px;background:#fff;border:1px dashed #c9d8e8;font-size:.88rem;color:#4a5d73}
 @media (prefers-color-scheme:dark){.dhaki__alert.is-cal{background:#132a42;border-color:#21405f}.dhaki__alert.is-cal .dhaki__akind{color:#8cc0f2}
 .dhaki__chip{background:#132a42;border-color:#21405f;color:#cfe4fa}.dhaki__added{color:#8cc0f2}.dhaki__empty{background:#132a42;border-color:#21405f;color:#a9b8c8}}
+.dhaki__recos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.dhaki__reco{display:flex;flex-direction:column;gap:6px;padding:12px;border-radius:16px;background:#fff;border:1px solid #dbe7f4;box-shadow:0 6px 16px -14px rgba(10,32,61,.5);min-width:0}
+.dhaki__reco.is-wide{grid-column:1/-1}
+.dhaki__reco.tone-event{background:#f3f8fe;border-color:#c9ddf3}
+.dhaki__reco.tone-warn{background:#fff6e6;border-color:#f2d08c}
+.dhaki__rtop{display:flex;gap:10px;align-items:flex-start}
+.dhaki__rico{font-size:1.6rem;line-height:1;flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#e6f0fb}
+.tone-warn .dhaki__rico{background:#ffe9c2}
+.dhaki__rtop>div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.dhaki__kicker{font-size:.74rem;font-weight:700;color:#2a6fb5}.tone-warn .dhaki__kicker{color:#8a5300}
+.dhaki__rtitle{font-size:1.02rem;line-height:1.25;color:#0a203d}
+.dhaki__reason{font-size:.8rem;color:#4a5d73}
+.dhaki__rbody{margin:0;font-size:.86rem;line-height:1.35;color:#24364a}
+.dhaki__sum{margin:2px 0 0;font-size:.84rem;line-height:1.45}
+.dhaki__margin{font-size:.74rem;color:#5b6b7d}
+.dhaki__ractions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.dhaki__toggle{font:inherit;font-size:.82rem;font-weight:700;padding:5px 12px;border-radius:999px;background:transparent;border:1.5px solid #2a6fb5;color:#1d5b99;cursor:pointer}
+.dhaki__items{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
+.dhaki__items li{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;background:#fff;border:1px solid #e1ebf6}
+.dhaki__items li>div:first-child{flex:1;min-width:0;display:flex;flex-direction:column;font-size:.85rem}
+.dhaki__items li small{color:#5b6b7d;font-size:.74rem}
+.dhaki__step{display:flex;align-items:center;gap:4px}
+.dhaki__step button{width:36px;height:36px;font-size:1.05rem;border-radius:50%;border:1px solid #c9d8e8;background:#f5f9fd;font:inherit;font-weight:700;cursor:pointer;color:#1d5b99}
+.dhaki__step b{min-width:26px;text-align:center}
+@media (prefers-color-scheme:dark){.dhaki__reco{background:#132a42;border-color:#21405f}.dhaki__reco.tone-event{background:#12304d;border-color:#26507a}
+.dhaki__reco.tone-warn{background:#3a2c10;border-color:#6b5320}.dhaki__rico{background:#1d3f62}.tone-warn .dhaki__rico{background:#5a4318}
+.dhaki__rtitle{color:#e8f0f8}.dhaki__reason,.dhaki__margin,.dhaki__items li small{color:#a9b8c8}.dhaki__rbody{color:#d3dfeb}.dhaki__kicker{color:#8cc0f2}.tone-warn .dhaki__kicker{color:#f2c97a}
+.dhaki__toggle{border-color:#8cc0f2;color:#cfe4fa}.dhaki__items li{background:#10243a;border-color:#21405f}.dhaki__step button{background:#17324e;border-color:#21405f;color:#cfe4fa}}
+.dhaki__items[hidden]{display:none}
+.dhaki__ractions .dhaki__addall,.dhaki__ractions .dhaki__toggle{min-height:38px;padding:8px 14px;font-size:.86rem}
 .dhakia{margin:0 0 18px;padding:18px;border-radius:20px;background:linear-gradient(160deg,#eaf3fc,#fff);border:1px solid #cfe0f3;color:#0a203d}
 .dhakia h2{margin:0 0 6px;font-size:1.3rem}
 .dhakia h3{margin:0;font-size:1.02rem}
@@ -224,6 +254,15 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       inDays: 'dans {n} jours', tomorrowD: 'demain', todayD: 'aujourd’hui', toConfirm: 'date à confirmer',
       propose: 'À prévoir', usualQty: 'habituel : {q}', addAll: 'Tout ajouter au panier', added: '✓ Ajouté au panier', addFail: 'Panier occupé par un autre dépôt : videz-le d’abord.', addOne: 'Ajouter',
       restockAdd: 'Ajouter {q}',
+      less: 'Moins', more: 'Plus',
+      recos: 'Recommandations du jour', outlook: 'Prévisions du jour', addOrder: 'Ajouter à la commande', viewList: 'Voir la liste', hideList: 'Masquer la liste',
+      marginNote: 'Quantités : votre habitude +20 % (marge de prudence, modifiable).',
+      act: { match: 'Préparez le match', event: 'Préparez l’événement', ceremony: 'Préparez la cérémonie', power_cut: 'Coupure d’électricité : anticipez', water_cut: 'Coupure d’eau : faites des réserves', prevention: 'Prévention', other: 'À savoir' },
+      why: { match: 'Un match près de chez vous attire souvent du monde avant et après.', event: 'Un événement près de chez vous peut vous amener plus de clients.', ceremony: 'Une cérémonie près de chez vous peut vous amener plus de clients.', water_cut: 'Gardez de l’eau pour la cuisine et le service.', power_cut: 'Évitez de trop stocker de frais la veille ; prévoyez de l’eau et des conserves.', prevention: '', other: '' },
+      hotT: 'Prévoyez des boissons fraîches', hotR: 'Il fera jusqu’à {t}° aujourd’hui.', coldT: 'Plats chauds', coldR: 'Seulement {t}° aujourd’hui : chorba et soupes.',
+      rainT: 'Pluie demain', rainR: '≈ {m} mm prévus : passez votre commande dès aujourd’hui.',
+      restockT: 'Il est temps de recommander', restockR: 'D’après vos commandes, ces produits arrivent au bout de leur cycle habituel.',
+      weekendT: 'Préparez le week-end', weekendR: 'Vos produits habituels, à vos quantités habituelles.', firstT: 'Bienvenue',
       days: ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'],
       daysLong: ['le dimanche', 'le lundi', 'le mardi', 'le mercredi', 'le jeudi', 'le vendredi', 'le samedi'],
       wx: { clear: 'Ensoleillé', partly: 'Peu nuageux', cloudy: 'Nuageux', fog: 'Brouillard', rain: 'Pluie', showers: 'Averses', snow: 'Neige', storm: 'Orage' },
@@ -247,6 +286,15 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       inDays: 'بعد {n} أيام', tomorrowD: 'غدوة', todayD: 'اليوم', toConfirm: 'التاريخ يتأكد',
       propose: 'حضّر', usualQty: 'عادة: {q}', addAll: 'زيد الكل للسلة', added: '✓ تزاد للسلة', addFail: 'السلة فيها مخزن آخر: فرّغها قبل.', addOne: 'زيد',
       restockAdd: 'زيد {q}',
+      less: 'نقّص', more: 'زيد واحد',
+      recos: 'توصيات ذكية اليوم', outlook: 'توقعات اليوم', addOrder: 'إضافة للطلب', viewList: 'عرض القائمة', hideList: 'خبّي القائمة',
+      marginNote: 'الكميات: عادتك +20٪ (احتياط، تنجم تبدّلها).',
+      act: { match: 'حضّر للماتش', event: 'حضّر للحدث', ceremony: 'حضّر للحفلة', power_cut: 'قطع الضو: حضّر روحك', water_cut: 'قطع الماء: خزّن ماء', prevention: 'وقاية', other: 'معلومة' },
+      why: { match: 'ماتش قريب منك عادة يجيب برشا عباد قبل و بعد.', event: 'حدث قريب منك ينجم يجيبلك حرفاء أكثر.', ceremony: 'حفلة قريبة منك تنجم تجيبلك حرفاء أكثر.', water_cut: 'خلّي ماء للكوجينة و الخدمة.', power_cut: 'ما تكثرش من الفريش من البارح؛ حضّر ماء و معلبات.', prevention: '', other: '' },
+      hotT: 'حضّر مشروبات باردة', hotR: 'السخانة توصل {t}° اليوم.', coldT: 'ماكلة سخونة', coldR: 'برد اليوم ({t}°): شربة و ماكلة سخونة.',
+      rainT: 'مطر غدوة', rainR: '≈ {m} مم متوقعة: عدّي طلبيتك اليوم.',
+      restockT: 'وقت تعاود تطلب', restockR: 'حسب طلبياتك، المنتوجات هاذي وفى وقتها العادي.',
+      weekendT: 'حضّر للويكاند', weekendR: 'منتوجاتك العادية بالكميات العادية.', firstT: 'مرحبا',
       days: ['أحد', 'اثنين', 'ثلاثاء', 'إربعاء', 'خميس', 'جمعة', 'سبت'],
       daysLong: ['نهار الأحد', 'نهار الاثنين', 'نهار الثلاثاء', 'نهار الإربعاء', 'نهار الخميس', 'نهار الجمعة', 'نهار السبت'],
       wx: { clear: 'مشمس', partly: 'شوية سحاب', cloudy: 'مغيّم', fog: 'ضباب', rain: 'مطر', showers: 'رشّات مطر', snow: 'ثلج', storm: 'عاصفة' },
@@ -270,6 +318,15 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       inDays: 'in {n} days', tomorrowD: 'tomorrow', todayD: 'today', toConfirm: 'date to be confirmed',
       propose: 'To plan', usualQty: 'usual: {q}', addAll: 'Add all to cart', added: '✓ Added to cart', addFail: 'Your cart holds another depot: empty it first.', addOne: 'Add',
       restockAdd: 'Add {q}',
+      less: 'Less', more: 'More',
+      recos: 'Today’s recommendations', outlook: 'Today’s outlook', addOrder: 'Add to order', viewList: 'View list', hideList: 'Hide list',
+      marginNote: 'Quantities: your usual +20% (safety margin, editable).',
+      act: { match: 'Get ready for the match', event: 'Get ready for the event', ceremony: 'Get ready for the ceremony', power_cut: 'Power cut: plan ahead', water_cut: 'Water cut: stock up', prevention: 'Prevention', other: 'Good to know' },
+      why: { match: 'A match near you often brings crowds before and after.', event: 'An event near you may bring more customers.', ceremony: 'A ceremony near you may bring more customers.', water_cut: 'Keep water for cooking and service.', power_cut: 'Avoid overstocking fresh food the day before; keep water and canned goods.', prevention: '', other: '' },
+      hotT: 'Stock up on cold drinks', hotR: 'Up to {t}° today.', coldT: 'Hot dishes', coldR: 'Only {t}° today: chorba and soups.',
+      rainT: 'Rain tomorrow', rainR: '≈ {m} mm expected: place your order today.',
+      restockT: 'Time to reorder', restockR: 'Based on your orders, these products are at the end of their usual cycle.',
+      weekendT: 'Get ready for the weekend', weekendR: 'Your usual products, in your usual quantities.', firstT: 'Welcome',
       days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
       daysLong: ['on Sundays', 'on Mondays', 'on Tuesdays', 'on Wednesdays', 'on Thursdays', 'on Fridays', 'on Saturdays'],
       wx: { clear: 'Sunny', partly: 'Partly cloudy', cloudy: 'Cloudy', fog: 'Fog', rain: 'Rain', showers: 'Showers', snow: 'Snow', storm: 'Storm' },
@@ -403,21 +460,6 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
     return { count: recent.length, byDay, usual, restock, active, week: wk };
   }
 
-  function tips(L, wx, a) {
-    const out = [];
-    for (const r of a.restock.slice(0, 2)) { const h = CTX.habits.find((x) => x.name === r.name); out.push({ icon: '🔁', title: r.name, text: fill(L.restock, { n: r.every, d: r.since }), q: r.name, ref: h && byRef(h.ref) ? h.ref : null, qty: h ? Math.max(1, h.usual_qty || 1) : 1 }); }
-    if (wx) {
-      const tmax = Math.round(wx.today.max);
-      if (tmax >= 28) out.push({ icon: '🥤', text: fill(L.hot, { t: tmax }), q: 'boisson' });
-      else if (tmax <= 14) out.push({ icon: '🍲', text: fill(L.cold, { t: tmax }), q: 'chorba' });
-      if (wx.tomorrow.rain >= 2) out.push({ icon: '☔', text: fill(L.rainTomorrow, { m: num(wx.tomorrow.rain) }) });
-    }
-    const wd = tunisParts(new Date()).wd;
-    if (wd === 4 || wd === 5) out.push({ icon: '📅', text: L.weekend, q: 'poulet' });
-    if (!a.count && out.length < 3) out.push({ icon: '💡', text: L.firstTip });
-    return out.slice(0, 3);
-  }
-
   const money = (m) => {
     const v = Math.round(m || 0), int = String(Math.floor(v / 1000)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
     return `DT\u00a0${int}.${String(v % 1000).padStart(3, '0')}`;
@@ -462,11 +504,6 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
     return out.slice(0, 8);
   }
   const pname = (l, p) => (l === 'ar' && p.name_ar) || (l === 'en' && p.name_en) || p.name;
-  function chipsHtml(L, l, list, id) {
-    if (!list.length) return '';
-    return `<div class="dhaki__chips" data-group="${esc(id)}"><small>${esc(L.propose)} :</small>${list.map((x) => `<button type="button" class="dhaki__chip" data-add="${esc(x.p.ref)}" data-qty="${x.qty}">${esc(pname(l, x.p))} <b class="tabular">×${x.qty}</b></button>`).join('')}
-      <button type="button" class="dhaki__addall" data-addall="${esc(id)}">🛒 ${esc(L.addAll)}</button><small class="dhaki__added" aria-live="polite"></small></div>`;
-  }
   function addToCart(refs) {
     const api = window.__amineCart, depot = CTX.catalog && CTX.catalog.depot;
     if (!api || !depot) return false;
@@ -476,39 +513,77 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
   }
 
   const KIND_ICON = { event: '🎉', match: '⚽', ceremony: '💍', power_cut: '⚡', water_cut: '💧', prevention: '⚠️', other: '📢', holiday: '🇹🇳', season: '🌙' };
-  function alertsHtml(L, l, alerts, where) {
-    alerts = alerts || [];
-    const cal = calendarSoon();
+  // Produits proposés par défaut selon le type (complétés par les produits habituels du restaurant).
+  const KIT = {
+    match: ['escalope-poulet-kg', 'ailes-poulet-kg', 'huile-friture-5-l', 'cola-24-cl', 'eau-minerale-0-5-l', 'boite-repas', 'serviettes'],
+    event: ['cola-1-5-l', 'eau-minerale-1-5-l', 'gobelet', 'serviettes', 'boite-repas'],
+    ceremony: ['eau-minerale-1-5-l', 'cola-1-5-l', 'jus-orange-1-l', 'gobelet', 'serviettes'],
+    water_cut: ['eau-minerale-6-l', 'gobelet', 'serviettes', 'essuie-tout-rouleau'],
+    power_cut: ['eau-minerale-1-5-l', 'thon-vegetale-400-g', 'concentre-tomate-800-g'],
+    hot: ['eau-minerale-0-5-l', 'cola-24-cl', 'citronnade-1-l', 'boisson-gazeuse-orange-24-cl'],
+    cold: ['chorba-frik-250-g', 'langue-oiseau-500-g', 'concentre-tomate-800-g'],
+  };
+  const BUSY = new Set(['match', 'event', 'ceremony']);
+  const items = (refs, extraHabits, margin) => proposals(refs, extraHabits).map((x) => ({ ...x, qty: margin && x.habit ? Math.ceil(x.qty * 1.2) : x.qty, usual: x.habit ? x.qty : null }));
+
+  function recos(L, l, wx, a, alerts, where) {
+    const out = [];
     const rel = (n) => (n === 0 ? L.todayD : n === 1 ? L.tomorrowD : fill(L.inDays, { n }));
-    const calHtml = cal.map((c) => {
-      const dfmt = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(c.d + 'T12:00:00Z'));
-      return `<li class="dhaki__alert is-cal"><span class="dhaki__aico" aria-hidden="true">${KIND_ICON[c.k]}</span><div>
-        <small class="dhaki__akind">${esc(L.kinds[c.k])} · ${esc(rel(c.days))}</small><b>${esc(c[l] || c.fr)}</b>
-        <small>${esc(dfmt)}${c.p ? ` · ${esc(L.toConfirm)}` : ''}</small><p>${esc(c['t' + l] || c.tfr)}</p>
-        ${chipsHtml(L, l, proposals(c.refs, 3), 'cal-' + c.d)}</div></li>`;
-    }).join('');
-    if (!alerts.length && !cal.length) return `<h3 class="dhaki__h">${esc(L.events)}</h3><p class="dhaki__empty">${esc(L.noEvents)}</p>`;
-    const head = `<h3 class="dhaki__h">${esc(L.events)}</h3>`;
     const fmt = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'Africa/Tunis', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
-    const hm = new Intl.DateTimeFormat('fr-TN', { timeZone: 'Africa/Tunis', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
-    return `${head}<ul class="dhaki__alerts">${alerts.slice(0, 3).map((x) => {
-      const title = (l === 'ar' && x.title_ar) || x.title_fr, body = (l === 'ar' && x.body_ar) || x.body_fr;
-      const s = new Date(x.starts_at), e = new Date(x.ends_at);
-      const when = tunisDay(s) === tunisDay(e) ? `${fmt.format(s)} – ${hm.format(e)}` : `${fmt.format(s)} – ${fmt.format(e)}`;
-      let near = '';
+    for (const x of (alerts || []).slice(0, 3)) {
+      const cut = x.kind === 'power_cut' || x.kind === 'water_cut', busy = BUSY.has(x.kind);
+      let near = L.inZone;
       if (x.lat != null && where && where.lat != null) {
         const R = 6371000, r = (v) => v * Math.PI / 180, dLat = r(x.lat - where.lat), dLng = r(x.lng - where.lng);
         const m = 2 * R * Math.asin(Math.sqrt(Math.sin(dLat / 2) ** 2 + Math.cos(r(where.lat)) * Math.cos(r(x.lat)) * Math.sin(dLng / 2) ** 2));
         near = fill(L.away, { m: m < 1000 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1)} km` });
-      } else near = L.inZone;
-      const cut = x.kind === 'power_cut' || x.kind === 'water_cut';
-      const prods = chipsHtml(L, l, proposals((x.products || []).map((p) => p.ref), cut ? 0 : 2), 'al-' + x.id);
-      return `<li class="dhaki__alert${cut ? ' is-cut' : ''}"><span class="dhaki__aico" aria-hidden="true">${KIND_ICON[x.kind] || '📢'}</span><div>
-        <small class="dhaki__akind">${esc(L.kinds[x.kind] || '')} · ${esc(near)}</small><b>${esc(title)}</b>
-        <small class="tabular">${esc(when)}</small>${body ? `<p>${esc(body)}</p>` : ''}
-        ${prods}</div></li>`;
-    }).join('')}${calHtml}</ul>`;
+      }
+      const refs = (x.products || []).length ? x.products.map((p) => p.ref) : KIT[x.kind] || [];
+      const body = (l === 'ar' ? x.body_ar || L.why[x.kind] || x.body_fr : x.body_fr || L.why[x.kind]) || '';
+      out.push({ id: 'al-' + x.id, tone: cut ? 'warn' : 'event', wide: true, icon: KIND_ICON[x.kind] || '📢',
+        kicker: `${L.kinds[x.kind] || ''} · ${near}`, title: L.act[x.kind] || L.kinds[x.kind],
+        reason: `${(l === 'ar' && x.title_ar) || x.title_fr} · ${fmt.format(new Date(x.starts_at))}`, body,
+        list: items(refs, busy ? 2 : 0, busy), margin: busy });
+    }
+    for (const c of calendarSoon()) {
+      const busy = c.k === 'event';
+      const dfmt = new Intl.DateTimeFormat(l === 'ar' ? 'ar-TN' : l === 'en' ? 'en-GB' : 'fr-TN', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(c.d + 'T12:00:00Z'));
+      out.push({ id: 'cal-' + c.d, tone: 'event', wide: true, icon: KIND_ICON[c.k], kicker: `${L.kinds[c.k]} · ${rel(c.days)}`,
+        title: c[l] || c.fr, reason: `${dfmt}${c.p ? ` · ${L.toConfirm}` : ''}`, body: c['t' + l] || c.tfr,
+        list: items(c.refs, 3, busy), margin: busy });
+    }
+    if (a.restock.length) {
+      const refs = a.restock.map((r) => (CTX.habits.find((h) => h.name === r.name) || {}).ref).filter(Boolean);
+      const first = a.restock[0];
+      out.push({ id: 'restock', tone: 'tip', icon: '🔁', kicker: fill(L.restock, { n: first.every, d: first.since }), title: L.restockT, body: L.restockR, list: items(refs, 0, false) });
+    }
+    if (wx) {
+      const tmax = Math.round(wx.today.max);
+      if (tmax >= 28) out.push({ id: 'hot', tone: 'tip', icon: '🥤', title: L.hotT, body: fill(L.hotR, { t: tmax }), list: items(KIT.hot, 0, false) });
+      else if (tmax <= 14) out.push({ id: 'cold', tone: 'tip', icon: '🍲', title: L.coldT, body: fill(L.coldR, { t: tmax }), list: items(KIT.cold, 0, false) });
+      if (wx.tomorrow.rain >= 2) out.push({ id: 'rain', tone: 'tip', icon: '☔', title: L.rainT, body: fill(L.rainR, { m: num(wx.tomorrow.rain) }), list: items([], 3, false) });
+    }
+    const wd = tunisParts(new Date()).wd;
+    if ((wd === 4 || wd === 5) && CTX.habits.length) out.push({ id: 'weekend', tone: 'tip', icon: '📅', title: L.weekendT, body: L.weekendR, list: items([], 4, false) });
+    if (!a.count) out.push({ id: 'first', tone: 'tip', wide: true, icon: '💡', title: L.firstT, body: L.firstTip, list: [] });
+    return out.slice(0, 6);
   }
+
+  function recoHtml(L, l, r) {
+    const list = r.list || [];
+    const sum = list.slice(0, 3).map((x) => `${esc(pname(l, x.p))} <b class="tabular">×${x.qty}</b>`).join(' · ') + (list.length > 3 ? ` · +${list.length - 3}` : '');
+    return `<article class="dhaki__reco tone-${r.tone}${r.wide ? ' is-wide' : ''}" data-group="${esc(r.id)}">
+      <div class="dhaki__rtop"><span class="dhaki__rico" aria-hidden="true">${r.icon}</span><div>${r.kicker ? `<small class="dhaki__kicker">${esc(r.kicker)}</small>` : ''}<b class="dhaki__rtitle">${esc(r.title)}</b>${r.reason ? `<small class="dhaki__reason">${esc(r.reason)}</small>` : ''}</div></div>
+      ${r.body ? `<p class="dhaki__rbody">${esc(r.body)}</p>` : ''}
+      ${list.length ? `<p class="dhaki__sum">${sum}</p>${r.margin ? `<small class="dhaki__margin">${esc(L.marginNote)}</small>` : ''}
+      <div class="dhaki__ractions"><button type="button" class="dhaki__addall" data-addall="${esc(r.id)}">🛒 ${esc(L.addOrder)}</button><button type="button" class="dhaki__toggle" data-toggle aria-expanded="false">${esc(L.viewList)}</button></div>
+      <ul class="dhaki__items" hidden>${list.map((x) => `<li data-ref="${esc(x.p.ref)}"><div><span>${esc(pname(l, x.p))}</span>${x.usual ? `<small>${esc(fill(L.usualQty, { q: x.usual }))}</small>` : x.p.unit ? `<small>${esc(x.p.unit)}</small>` : ''}</div>
+        <div class="dhaki__step"><button type="button" data-step="-1" aria-label="${esc(L.less)} · ${esc(pname(l, x.p))}">−</button><b class="tabular" data-qty aria-live="polite">${x.qty}</b><button type="button" data-step="1" aria-label="${esc(L.more)} · ${esc(pname(l, x.p))}">+</button></div>
+        <button type="button" class="dhaki__chip" data-add>${esc(L.addOne)}</button></li>`).join('')}</ul>
+      <small class="dhaki__added" aria-live="polite"></small>` : ''}
+    </article>`;
+  }
+
   function weekHtml(L, a) {
     const w = a.week;
     if (!w || (!w.orders && !w.prev)) return '';
@@ -527,14 +602,14 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
     if (wx) {
       const [k, ico] = wxKind(wx.now.sym), [k2, ico2] = wxKind(wx.tomorrow.sym);
       const r = wx.tomorrow.rain >= 0.5 ? fill(L.rainMm, { m: num(wx.tomorrow.rain) }) : L.noRain;
-      w = `<div class="dhaki__tiles">
+      w = `<h3 class="dhaki__h">${esc(L.outlook)}</h3><div class="dhaki__tiles">
         <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico}</span><b class="tabular">${Math.round(wx.now.t)}°</b><small>${esc(L.wx[k])} · ${esc(L.now)}</small><small class="tabular">${Math.round(wx.today.min)}° / ${Math.round(wx.today.max)}°</small></div>
         <div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">${ico2}</span><b>${esc(L.tomorrow)}</b><small>${esc(L.wx[k2])} · <span class="tabular">${Math.round(wx.tomorrow.min)}° / ${Math.round(wx.tomorrow.max)}°</span></small><small>${esc(r)}</small></div>
         ${a.usual ? `<div class="dhaki__tile"><span class="dhaki__ico" aria-hidden="true">🕙</span><b class="tabular">${String(a.usual.h).padStart(2, '0')}:00</b><small>${esc(L.usual)}</small><small>${esc(L.daysLong[a.usual.wd])}</small></div>` : ''}
       </div>`;
     }
-    const tp = tips(L, wx, a);
-    const list = tp.length ? `<h3 class="dhaki__h">${esc(L.tips)}</h3><ul class="dhaki__tips">${tp.map((t) => `<li><span aria-hidden="true">${t.icon}</span><p>${t.title ? `<b>${esc(t.title)}</b><br>` : ''}${esc(t.text)}</p>${t.ref ? `<button type="button" class="dhaki__go" data-add="${esc(t.ref)}" data-qty="${t.qty}">${esc(fill(L.restockAdd, { q: `×${t.qty}` }))}</button>` : t.q ? `<a class="dhaki__go" href="#/catalog?q=${encodeURIComponent(t.q)}">${esc(L.add)}</a>` : ''}</li>`).join('')}</ul>` : '';
+    const rs = recos(L, l, wx, a, alerts, where);
+    const list = `<h3 class="dhaki__h">${esc(L.recos)}</h3>${rs.length ? `<div class="dhaki__recos">${rs.map((r) => recoHtml(L, l, r)).join('')}</div>` : `<p class="dhaki__empty">${esc(L.noEvents)}</p>`}`;
     let chart = '';
     if (a.count >= 3) {
       const max = Math.max(...a.byDay, 1), order = l === 'ar' ? [6, 0, 1, 2, 3, 4, 5] : [1, 2, 3, 4, 5, 6, 0];
@@ -546,7 +621,7 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       ? `${esc(L.srcOrders)} ${esc(L.srcWeather)} (<a href="https://api.met.no/" target="_blank" rel="noopener">api.met.no</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).`
       : esc(L.srcOrders);
     return `<header class="dhaki__head"><img src="${ROBOT}" alt="" width="56" height="56"><div><h2>أمين الذكي</h2><p>${esc(L.sub)}</p><small>${esc(date)}${wx ? ` · ${esc(fill(L.at, { p: place }))}` : ''}</small></div></header>
-      ${track}${alertsHtml(L, l, alerts, where)}${w}${list}${weekHtml(L, a)}${chart}
+      ${track}${w}${list}${weekHtml(L, a)}${chart}
       <a class="btn btn--gold btn--block dhaki__cta" href="#/catalog">${esc(L.order)} →</a>
       <p class="dhaki__src">${src}</p>`;
   }
@@ -579,14 +654,26 @@ button.dhaki__go{border:0;font:inherit;font-weight:700;font-size:.85rem;cursor:p
       if (!el) {
         el = document.createElement('section'); el.id = 'amine-dhaki'; el.className = 'dhaki'; el.setAttribute('aria-label', 'أمين الذكي');
         el.addEventListener('click', (ev) => {
-          const L2 = T[lang()], one = ev.target.closest('[data-add]'), all = ev.target.closest('[data-addall]');
+          const L2 = T[lang()], card = ev.target.closest('[data-group]');
+          if (!card) return;
+          const tg = ev.target.closest('[data-toggle]');
+          if (tg) {
+            const ul = card.querySelector('.dhaki__items'), open = ul.hidden;
+            ul.hidden = !open; tg.setAttribute('aria-expanded', String(open)); tg.textContent = open ? L2.hideList : L2.viewList;
+            return;
+          }
+          const st = ev.target.closest('[data-step]');
+          if (st) {
+            const q = st.parentElement.querySelector('[data-qty]');
+            q.textContent = String(Math.min(999, Math.max(1, (Number(q.textContent) || 1) + Number(st.dataset.step))));
+            return;
+          }
+          const one = ev.target.closest('[data-add]'), all = ev.target.closest('[data-addall]');
           if (!one && !all) return;
-          const box = (one || all).closest('[data-group]') || (one || all).parentElement;
-          const items = all ? [...box.querySelectorAll('[data-add]')].map((b) => [b.dataset.add, Number(b.dataset.qty) || 1]) : [[one.dataset.add, Number(one.dataset.qty) || 1]];
-          const ok = addToCart(items);
-          const msg = box.querySelector('.dhaki__added');
+          const rows = all ? [...card.querySelectorAll('.dhaki__items li')] : [one.closest('li')];
+          const ok = addToCart(rows.map((li) => [li.dataset.ref, Number(li.querySelector('[data-qty]').textContent) || 1]));
+          const msg = card.querySelector('.dhaki__added');
           if (msg) msg.textContent = ok ? L2.added : L2.addFail;
-          else (one || all).textContent = ok ? L2.added : L2.addFail;
           if (ok) (one || all).disabled = true;
         });
       }
